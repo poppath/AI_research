@@ -44,6 +44,7 @@
 | 07 | สำหรับ AI | แผนการเรียนรู้และวิธีใช้คลังความรู้ | [`07-ai-learning/training-guide.md`](07-ai-learning/training-guide.md) |
 | 07 | สำหรับ AI | ชุดคำถาม-คำตอบตัวอย่าง (seed Q&A dataset) | [`07-ai-learning/qa-seed-dataset.md`](07-ai-learning/qa-seed-dataset.md) |
 | 08 | ภาคอุตสาหกรรม | **ฐานความรู้แยกตาม S&P 500 / GICS** — 11 ภาค (ประเด็นบัญชี, กรณีศึกษา, บริบทไทย) + ชุด Q&A ฝึกฝน AI | [`08-industry-sectors/README.md`](08-industry-sectors/README.md) |
+| 09 | ทักษะการบัญชี | **ทักษะครบวงจร** — วงจรการบัญชี (งานเข้า-ออก), โครงสร้างทุกบรรทัดงบการเงิน, งบกระแสเงินสด CFO/CFI/CFF, Internal Audit, ส่วนงานในบริษัท, การแก้ปัญหา, นโยบายต่างๆ | [`09-accounting-skills/README.md`](09-accounting-skills/README.md) |
 | — | อ้างอิง | แหล่งข้อมูลอ้างอิงทั้งหมด | [`sources.md`](sources.md) |
 
 ## วิธีการใช้งานสำหรับ AI
