@@ -13,6 +13,33 @@
 
 ---
 
+## คลังความรู้ด้านการเงินและบัญชี (Finance & Accounting Knowledge Base)
+
+คลังความรู้เชิงลึกด้าน **การเงินและบัญชี** ตามมาตรฐานการเงินและบัญชีของไทยและสากล — สร้างขึ้นเพื่อให้ **AI** สามารถเรียนรู้ อ้างอิง และตอบคำถามได้อย่างถูกต้อง
+
+**เนื้อหาครอบคลุม:**
+
+- **มาตรฐานของไทย** — TFRS, TFRS for NPAEs, TAS, กฎหมายไทย (พ.ร.บ. บัญชี 2543, พ.ร.บ. วิชาชีพบัญชี 2547), ก.ล.ต., ธปท., คปภ.
+- **มาตรฐานสากล** — IFRS, IAS, IFRS for SMEs, IFRS 19, IPSAS, US GAAP, Basel
+- **หลักการบัญชี** — กรอบแนวคิด, วงจรการบัญชี, งบการเงิน, หัวข้อสำคัญ (รายได้, เครื่องมือทางการเงิน, ค่าเช่า, ภาษี, ประกันภัย)
+- **ระบบภาษีไทย** — CIT, WHT, VAT, e-Tax Invoice/e-Receipt, Transfer Pricing
+- **การเงิน** — Corporate Finance, วิเคราะห์งบการเงิน, การบริหารความเสี่ยง
+- **คำศัพท์และชุดข้อมูล Q&A** สำหรับ AI
+
+| หมวด | คำอธิบาย | ลิงก์ |
+| :--- | :--- | :--- |
+| ภาพรวม | แผนที่ระบบมาตรฐานไทย–สากล, กฎหมายและหน่วยงานกำกับ | [`knowledge-base/finance-accounting/`](knowledge-base/finance-accounting/) |
+| มาตรฐานไทย | TFRS, TFRS for NPAEs, ระบบภาษี, ปฏิทินการยื่น | [`knowledge-base/finance-accounting/02-thailand/`](knowledge-base/finance-accounting/02-thailand/) |
+| มาตรฐานสากล | IFRS, IFRS for SMEs, IPSAS, US GAAP | [`knowledge-base/finance-accounting/03-international/`](knowledge-base/finance-accounting/03-international/) |
+| หลักการบัญชี | กรอบแนวคิด, วงจรการบัญชี, งบการเงิน, หัวข้อสำคัญ | [`knowledge-base/finance-accounting/04-accounting-core/`](knowledge-base/finance-accounting/04-accounting-core/) |
+| การเงิน | Corporate Finance, วิเคราะห์งบการเงิน, ความเสี่ยง | [`knowledge-base/finance-accounting/05-finance/`](knowledge-base/finance-accounting/05-finance/) |
+| คำศัพท์ | อภิธานศัพท์, ตัวย่อ | [`knowledge-base/finance-accounting/06-glossary/`](knowledge-base/finance-accounting/06-glossary/) |
+| สำหรับ AI | แผนการเรียนรู้, ชุด Q&A | [`knowledge-base/finance-accounting/07-ai-learning/`](knowledge-base/finance-accounting/07-ai-learning/) |
+
+**เข้าถึงได้จาก:** [`knowledge-base/finance-accounting/README.md`](knowledge-base/finance-accounting/README.md)
+
+---
+
 ## สรุปตัวเลขสำคัญของตลาดไทย (Key Highlights — ธ.ค. 2569)
 
 * **ขนาดตลาดสถานีชาร์จไทย:** มูลค่าประมาณ **534.19 ล้านดอลลาร์สหรัฐ** ในปี 2569 และคาดว่าจะเติบโตสู่ **1,450 ล้านดอลลาร์สหรัฐ** ภายในปี 2573 (**CAGR ~28.41%**)

@@ -1,0 +1,59 @@
+# แหล่งข้อมูลอ้างอิง (Sources & References)
+
+> รวบรวมแหล่งข้อมูลที่ใช้สร้างคลังความรู้ — อัปเดต ธันวาคม 2569 (2026)
+> อ้างอิงวันที่เข้าถึง: **5 ธันวาคม 2569**
+
+## 1. มาตรฐาน IFRS และองค์กรระหว่างประเทศ
+
+| แหล่งข้อมูล | เนื้อหา | URL |
+| :--- | :--- | :--- |
+| IFRS Foundation — Jurisdictional Profile: Thailand | สถานะการนำ IFRS ไปใช้ในไทย, TFRS, PAE/NPAE | https://www.ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/thailand/ |
+| IFRS Foundation — Thailand Profile PDF | รายละเอียดการนำ IFRS ไปใช้ในไทย | https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/thailand-ifrs-profile.pdf |
+| ICAEW — Researching international accounting standards | โครงสร้าง IFRS, IAS, IPSAS | https://www.icaew.com/library/research-guides/international-accounting-standards |
+| ICAEW — IFRS for SMEs | IFRS for SMEs ประวัติและฉบับล่าสุด | https://www.icaew.com/technical/corporate-reporting/ifrs/ifrs-accounting-standards-tracker/ifrs-for-smes |
+| PwC Viewpoint — IFRS for SMEs Accounting Standard | รายละเอียด IFRS for SMEs | https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/ifrs_and_us_gaap_sim/ifrs_and_us_gaap_sim_US/chapter_16_ifrs_for__US/161_ifrs_for_small_a_US.html |
+| Uniqus — IFRS for SMEs Third Edition (2025) | สาระสำคัญ IFRS for SMEs ฉบับที่ 3 | https://uniqus.com/navigating-ifrs-for-smes-accounting-standard-third-edition-2025/ |
+
+## 2. มาตรฐานไทย
+
+| แหล่งข้อมูล | เนื้อหา | URL |
+| :--- | :--- | :--- |
+| สภาวิชาชีพบัญชี — มาตรฐาน (TFAC Standards) | รายการมาตรฐาน TFRS/TAS/TSIC/TFRIC, วันที่บังคับใช้ | https://acpro-std.tfac.or.th/standard/113/ |
+| สภาวิชาชีพบัญชี — ขั้นตอนการจัดทำมาตรฐาน (Due Process) | กระบวนการออก TFRS | https://acpro-std.tfac.or.th/standard/71/ |
+| สภาวิชาชีพบัญชี — มาตรฐานการรายงานทางการเงินปรับปรุง 2562 | รายการและวันบังคับใช้ TFRS | https://acpro-std.tfac.or.th/page/27 |
+| RSM Thailand — TFRS for NPAEs (Revised 2022) | สาระสำคัญ TFRS for NPAEs ฉบับปรับปรุง 2565 | https://www.rsm.global/thailand/insights/thai-financial-reporting-standard-non-publicly-accountable-entities-revised-2022 |
+| Forvis Mazars — Revision of TFRS for NPAEs effective 1 Jan 2023 | การเปลี่ยนผ่านสู่ TFRS for NPAEs | https://www.mazars.co.th/Home/Insights/Doing-Business-in-Thailand/Accounting/Revised-TFRS-for-NPAEs-effective |
+
+## 3. กฎหมายและหน่วยงานกำกับ
+
+| แหล่งข้อมูล | เนื้อหา | URL |
+| :--- | :--- | :--- |
+| IFAC — Thailand Member Country Profile | โครงสร้างกฎหมายและกำกับดูแลด้านบัญชีของไทย | https://www.ifac.org/about-ifac/membership/profile/thailand |
+| Juslaws — Filing Financial Statements in Thailand (2026) | กำหนดเวลาและหน้าที่ส่งงบการเงินไทย | https://www.juslaws.com/articles/filing-financial-statements-thailand-deadlines-and-liabilities |
+| LexBangkok — Accounting and Tax in Thailand (2025) | ภาพรวมบัญชีและภาษีไทย | https://lexbangkok.com/accounting-tax-thailand/ |
+| Khonsu Legal — Annual Audit in Thailand: 2026 Deadlines | กำหนดเวลา audit, AGM, DBD, PND | https://khonsulegal.com/insights/annual-audit-deadlines-penalties/ |
+| ASEAN Briefing — Filing Corporate Income Tax in Thailand | อัตราและกำหนดเวลา CIT | https://www.aseanbriefing.com/news/filing-corporate-income-tax-thailand-a-guide-for-foreign-investors/ |
+
+## 4. ภาษีไทย
+
+| แหล่งข้อมูล | เนื้อหา | URL |
+| :--- | :--- | :--- |
+| PwC — Thai Tax 2024/25 Booklet | อัตรา CIT, WHT, VAT, SME | https://www.pwc.com/th/en/tax/assets/thai-tax/thai-tax-booklet-2024-25.pdf |
+| iGROW Insights — How is a Thai company taxed? (2026) | CIT, WHT, VAT อัตราและมาตรการล่าสุด | https://www.igrow.co/insights/posts/2026-09-01-how-is-a-thai-company-taxed/ |
+| LexBangkok — Thailand e-Tax Incentives Extended to 2027 | มาตรการ e-Tax Invoice, e-Withholding, หักลดหย่อน 200% | https://lexbangkok.com/thailand-e-tax-incentives/ |
+| HLB Thailand — Cabinet approves extension of tax measures to 2027 | มาตรการภาษีอิเล็กทรอนิกส์ขยายถึง 2027 | https://www.hlbthai.com/cabinet-approves-extension-of-tax-measures-to-end-of-2027-to-promote-adoption-of-electronic-tax-systems/ |
+| Acclime — Transfer Pricing Obligations for Foreign-owned Companies in Thailand | ข้อกำหนด TP, Local File, โทษ | https://thailand.acclime.com/guides/transfer-pricing/ |
+| BizWings — Thailand Tax Compliance for Foreign Companies | กำหนดเวลา PND/PP, TP, โทษ | https://www.bizwings.co/post/thailand-tax-compliance-for-foreign-companies-a-free-diagnostic-tool-to-identify-gaps |
+| Narai Partners — Thailand Tax Law: Foreign Company Guide | ภาพรวมภาษีสำหรับบริษัทต่างประเทศ | https://naraipartners.com/legal-insights/tax-law-thailand-foreign-companies/ |
+
+## 5. การเงินและการวิเคราะห์
+
+| แหล่งข้อมูล | เนื้อหา | URL |
+| :--- | :--- | :--- |
+| Fortune.app — IFRS Accounting Standards | รายการ IFRS/IAS พร้อมวันบังคับใช้ | https://www.fortune.app/accounting/ifrs |
+
+## 6. ข้อควรระวัง
+
+- **ข้อมูลเป็นข้อมูลสาธารณะ** — อัปเดต ณ 5 ธันวาคม 2569 — มาตรฐานและการภาษีมีการเปลี่ยนแปลง — **ตรวจสอบกับแหล่งข้อมูลล่าสุดก่อนใช้งานจริง**
+- **TFRS มีลิขสิทธิ์ของ IFRS Foundation** — ฉบับแปลภาษาไทยเผยแพร่ในประเทศไทยเท่านั้น
+- อัตราภาษีและมาตรการ — โดยเฉพาะ VAT 7%, WHT 1% e-Withholding, หักลดหย่อน 200% — **ต้องตรวจสอบประกาศราชกิจจานุเบกษาฉบับสมบูรณ์**
