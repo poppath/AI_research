@@ -52,7 +52,19 @@
 | :--- | :--- | :--- |
 | Fortune.app — IFRS Accounting Standards | รายการ IFRS/IAS พร้อมวันบังคับใช้ | https://www.fortune.app/accounting/ifrs |
 
-## 6. ข้อควรระวัง
+## 6. GICS และ S&P 500
+
+| แหล่งข้อมูล | เนื้อหา | URL |
+| :--- | :--- | :--- |
+| S&P Dow Jones Indices — GICS Methodology | โครงสร้าง GICS: 11 sectors, 25 industry groups, 74 industries, 163 sub-industries | https://www.spglobal.com/spdji/en/documents/methodologies/methodology-gics.pdf |
+| MSCI — GICS Methodology (Aug 2024) | รายละเอียดโครงสร้าง GICS ของ MSCI | https://www.msci.com/indexes/documents/methodology/1_MSCI_Global_Industry_Classification_Standard_GICS_Methodology_20240801.pdf |
+| S&P Dow Jones Indices — S&P 500 Index | ข้อมูล S&P 500 และน้ำหนักภาค (GICS sectors) | https://www.spglobal.com/spdji/en/indices/equity/sp-500/ |
+| History of Market — S&P 500 Sector Weights | น้ำหนักภาค S&P 500 แบบสด (GICS sector breakdown) | https://historyofmarket.com/sp500/sectors/ |
+| Charles Schwab — Monthly Stock Sector Outlook | ภาพรวม 11 ภาค S&P 500 และน้ำหนัก | https://www.schwab.com/learn/story/stock-sector-outlook |
+| FINRA — Guide to Equity Market Sectors | คำอธิบาย 11 GICS sectors | https://www.finra.org/investors/insights/guide-to-equity-sectors |
+| Wikipedia — Global Industry Classification Standard | โครงสร้าง GICS พร้อมรหัสและตัวอย่าง | https://en.wikipedia.org/wiki/Global_Industry_Classification_Standard |
+
+## 7. ข้อควรระวัง
 
 - **ข้อมูลเป็นข้อมูลสาธารณะ** — อัปเดต ณ 5 ธันวาคม 2569 — มาตรฐานและการภาษีมีการเปลี่ยนแปลง — **ตรวจสอบกับแหล่งข้อมูลล่าสุดก่อนใช้งานจริง**
 - **TFRS มีลิขสิทธิ์ของ IFRS Foundation** — ฉบับแปลภาษาไทยเผยแพร่ในประเทศไทยเท่านั้น

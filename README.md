@@ -35,6 +35,7 @@
 | การเงิน | Corporate Finance, วิเคราะห์งบการเงิน, ความเสี่ยง | [`knowledge-base/finance-accounting/05-finance/`](knowledge-base/finance-accounting/05-finance/) |
 | คำศัพท์ | อภิธานศัพท์, ตัวย่อ | [`knowledge-base/finance-accounting/06-glossary/`](knowledge-base/finance-accounting/06-glossary/) |
 | สำหรับ AI | แผนการเรียนรู้, ชุด Q&A | [`knowledge-base/finance-accounting/07-ai-learning/`](knowledge-base/finance-accounting/07-ai-learning/) |
+| **ภาคอุตสาหกรรม** | **11 ภาคตาม S&P 500 / GICS** — ประเด็นบัญชี ตัวชี้วัด ความเสี่ยง และบริบทไทย | [`knowledge-base/finance-accounting/08-industry-sectors/`](knowledge-base/finance-accounting/08-industry-sectors/) |
 
 **เข้าถึงได้จาก:** [`knowledge-base/finance-accounting/README.md`](knowledge-base/finance-accounting/README.md)
 
