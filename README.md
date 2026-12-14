@@ -1,6 +1,20 @@
-# AI Research — ตลาดสถานีชาร์จรถยนต์ไฟฟ้า (EV Charging Station) ในประเทศไทย (2569–2573)
+# AI Research — ดัชนีงานวิจัย
 
-คลังรวบรวมรายงานวิจัยเชิงลึกด้าน **ตลาดโครงสร้างพื้นฐานสถานีชาร์จยานยนต์ไฟฟ้า (EV Charging Station)** โอกาสทางธุรกิจ เศรษฐศาสตร์การลงทุน และภูมิทัศน์การแข่งขันของผู้ให้บริการ (CPOs) ในประเทศไทย อัปเดตข้อมูลล่าสุด ณ **เดือนธันวาคม 2569 (ค.ศ. 2026)**
+**อัปเดตล่าสุด 14 ธันวาคม 2569 (2026-12-14)**
+
+| Branch | ขอบเขต | อัปเดตล่าสุด |
+| --- | --- | --- |
+| `main` | ดัชนีงานวิจัยและรายงานฐานตลาดสถานีชาร์จ | 14 ธ.ค. 2569 |
+| [`arena/EV_Station`](https://github.com/poppath/AI_research/tree/arena/EV_Station) | ตลาดสถานีชาร์จ EV ไทย | [14 ธ.ค. 2569](https://github.com/poppath/AI_research/commit/4f6310857dcb01cf4a6109765a71a155b67507c2) |
+| [`arena/Marketing_Playbook`](https://github.com/poppath/AI_research/tree/arena/Marketing_Playbook) | เพลย์บุ๊กการตลาดและ TikTok | [14 ธ.ค. 2569](https://github.com/poppath/AI_research/commit/6aaf7333ed17fee2f90d6118351b842ebf9884d2) |
+| [`arena/MetaAds×AIPlaybook2026`](https://github.com/poppath/AI_research/tree/arena/MetaAds%C3%97AIPlaybook2026) | Meta Ads และการวัดผล | [14 ธ.ค. 2569](https://github.com/poppath/AI_research/commit/3f56b91786381cf30f4aa69bb51e239c77e0e343) |
+| [`arena/b320bdc5-ai-research`](https://github.com/poppath/AI_research/tree/arena/b320bdc5-ai-research) | คลังความรู้การเงิน บัญชี และภาษี | [14 ธ.ค. 2569](https://github.com/poppath/AI_research/commit/506fdfcd65f5281c38fbbfeaccd5168ba1625ce4) |
+
+ไม่ใช่คำแนะนำการลงทุน
+
+## รายงานฐานตลาดสถานีชาร์จรถยนต์ไฟฟ้าในประเทศไทย (2569–2573)
+
+คลังรวบรวมรายงานวิจัยเชิงลึกด้าน **ตลาดโครงสร้างพื้นฐานสถานีชาร์จยานยนต์ไฟฟ้า (EV Charging Station)** โอกาสทางธุรกิจ เศรษฐศาสตร์การลงทุน และภูมิทัศน์การแข่งขันของผู้ให้บริการ (CPOs) ในประเทศไทย รายงานฐานจัดทำใน **เดือนธันวาคม 2569 (ค.ศ. 2026)**
 
 ---
 
