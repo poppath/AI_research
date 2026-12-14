@@ -114,3 +114,7 @@
 2. เอกสาร Meta เปลี่ยนบ่อยและบางส่วนต้องล็อกอิน → ควรตรวจ Ads Manager/Help Center โดยตรงก่อนตัดสินใจเรื่องสเปก
 3. ตัวเลข CPM/CPA ในบทความต่างประเทศใช้กับไทยไม่ได้ตรง ๆ → ต้องใช้ข้อมูลบัญชีจริง
 4. ข้อมูล Threads/WhatsApp ads ในไทยยังน้อย → ถือเป็น "ทดลอง" ไม่ใช่ "standard"
+
+## อัปเดตการวัดผลแอป · ธ.ค. 2026
+
+- Meta for Business, *How Updates to Meta’s AI Models Help App Advertisers Optimize for Longer-Term Value*, เผยแพร่ 2 ธ.ค. 2026, เปิดอ่าน 14 ธ.ค. 2026 — https://hr-hr.facebook.com/business/news/28d-app-value-optimzation

@@ -78,6 +78,12 @@
 
 ---
 
+### 3.3 หน้าต่างเพิ่มมูลค่าการซื้อในแอป 28 วัน
+
+- **Verified · 2 ธ.ค. 2026:** Meta เพิ่มตัวเลือกปรับการส่งโฆษณาตามมูลค่าการซื้อในแอป 28 วัน ควบคู่ตัวเลือก 7 วัน เปิดให้แคมเปญ Android ที่เข้าเกณฑ์ และอยู่ระหว่างทดสอบบน iOS ณ วันประกาศ ตัวเลือกนี้ใช้ปรับการส่งโฆษณาสำหรับแอป ขอบเขตต่างจากหน้าต่าง attribution สำหรับเว็บไซต์ [Meta for Business](https://hr-hr.facebook.com/business/news/28d-app-value-optimzation)
+- **Reported · 2 ธ.ค. 2026:** Meta รายงานว่าในการทดสอบแคมเปญ Android ค่า ROAS ที่วัดที่ 28 วันสูงขึ้นกว่า 4.7% เมื่อเทียบกับการปรับการส่งแบบ 7 วัน ผลนี้เป็นการทดสอบของแพลตฟอร์มและยังใช้เป็น benchmark ไทยไม่ได้ [Meta for Business](https://hr-hr.facebook.com/business/news/28d-app-value-optimzation)
+- **Verified · 2 ธ.ค. 2026:** Meta แนะนำให้ทดสอบอย่างน้อย 4 สัปดาห์และใช้ ROAS 28 วันจากแหล่งวัดเดียวกันทั้งสองกลุ่ม [Meta for Business](https://hr-hr.facebook.com/business/news/28d-app-value-optimzation)
+
 ## 4. Incrementality: คำถามที่ต้องตอบทุกไตรมาส
 
 ### 4.1 เครื่องมือและความเหมาะ
