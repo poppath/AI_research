@@ -1,5 +1,7 @@
 # AI_research
 
+**อัปเดตล่าสุด 14 ธ.ค. 2026** · เพิ่มค่าเริ่มต้น [TikTok Smart+ Catalog Ads สำหรับ Website](playbooks/tiktok-performance-marketing/02-campaign-structure-smartplus.md) และผลต่อการอ่านผลทดสอบครีเอทีฟ
+
 > **ตรวจ repo 7 พ.ย. 2026:** มีข้อจำกัดและคำเตือนสำคัญเรื่องสูตร/ตัวเลข/หลักฐานใน [repo review และ gap register](REPO-REVIEW-2026-11-07.md). เป็น research ไม่ใช่ระบบที่ทดสอบจริง; ตรวจแหล่งและบัญชีปัจจุบันก่อนใช้.
 
 Deep-research playbooks written so that **an AI agent can read, reason with, and execute them** — not just humans.

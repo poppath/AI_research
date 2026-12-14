@@ -7591,68 +7591,68 @@
           "text": "| Case: Fabletics | −11% CAC | [vendor] |"
         },
         {
-          "line": 75,
+          "line": 81,
           "status": "candidate_unreviewed",
           "text": "└── AG2: Interest / Lookalike 1% (ถ้ามี data)  งบ = 10× CPA"
         },
         {
-          "line": 81,
+          "line": 87,
           "status": "candidate_unreviewed",
           "text": "- ห้ามแตะ 7 วัน"
         },
         {
-          "line": 92,
+          "line": 98,
           "status": "candidate_unreviewed",
           "text": "[Manual] Conversions — Control (10-15% ของงบ)"
         },
         {
-          "line": 100,
+          "line": 106,
           "status": "candidate_unreviewed",
           "text": "↑ ใช้ creative ที่ authorize แล้ว ≥15-20 ชิ้น/SKU"
         },
         {
-          "line": 145,
+          "line": 151,
           "status": "candidate_unreviewed",
           "text": "| จำนวน optimization events | ~50 conversions ภายใน 7 วัน (ต่อ ad group) |"
         },
         {
-          "line": 146,
+          "line": 152,
           "status": "candidate_unreviewed",
           "text": "| งบขั้นต่ำ | ≥ $50/วันต่อ ad group (practical), platform min $20 |"
         },
         {
-          "line": 147,
+          "line": 153,
           "status": "candidate_unreviewed",
           "text": "| ระยะเวลาไม่แตะ | 7 วัน (Smart+), 3–5 วัน (manual) |"
         },
         {
-          "line": 162,
+          "line": 168,
           "status": "candidate_unreviewed",
           "text": "| 15 ad groups × งบ ฿500 | ไม่มี group ไหนถึง 50 conversions | 2–3 groups × งบมากพอ |"
         },
         {
-          "line": 166,
+          "line": 172,
           "status": "candidate_unreviewed",
           "text": "| ปิด campaign วันที่ 3 | ยังไม่ถึง 50 conversions = สุ่ม | ตั้ง kill criteria ล่วงหน้าเป็นวัน ไม่ใช่อารมณ์ |"
         },
         {
-          "line": 175,
+          "line": 181,
           "status": "candidate_unreviewed",
           "text": "- [ ] งบ ≥ 10× CPA ประมาณการ ต่อ ad group"
         },
         {
-          "line": 176,
+          "line": 182,
           "status": "candidate_unreviewed",
           "text": "- [ ] creative ≥ 3–6 ชิ้น (manual) / ≥ 6 (Smart+) — และเป็น 9:16"
         },
         {
-          "line": 178,
+          "line": 184,
           "status": "candidate_unreviewed",
           "text": "- [ ] มี exclusion: recent purchasers (30/60/90 วันตามรอบซื้อ)"
         }
       ],
       "path": "playbooks/tiktok-performance-marketing/02-campaign-structure-smartplus.md",
-      "sha256": "ca79e123227fd262e895a08809980dfe22eb88814e4c131aa8af7f3e7637b548"
+      "sha256": "d5b81270157a88b25e67f00e1ed2bb0212c37abd631d974c773e41c38a6b5d52"
     },
     {
       "candidates": [
@@ -8905,7 +8905,7 @@
         }
       ],
       "path": "playbooks/tiktok-performance-marketing/SOURCES.md",
-      "sha256": "8cc79ecf81b35bc3674260a8b583669baa4d97df280d63bfe21e6a0ab3b00a77"
+      "sha256": "581a3e1a309a290b3a3e83423229c71d8fac56c3a6bb8fd3c435894d08c22f05"
     }
   ],
   "method": "regex numeric lines; false positives and false negatives; not a complete claim extraction",

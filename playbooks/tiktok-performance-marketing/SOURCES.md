@@ -144,3 +144,7 @@
 2. **ตัวเลขไทยส่วนใหญ่มาจาก agency blog** ที่มี incentive ให้ดูเหมือนตลาดโต → ใช้ประกอบการตัดสินใจ ไม่ใช่ฐานพยากรณ์
 3. **ควรทำต่อ (next step):** ดึงข้อมูลจาก TikTok Ads Help Center โดยตรง (S1) + TikTok Creative Center (ฟรี) + ตัวเลขจริงจากบัญชีของคุณเอง เพื่อ replace vendor ranges ด้วย primary benchmarks
 4. บทความหลายชิ้นในลิสต์มีรูปแบบ AI-generated SEO content (ตัวเลขกลม ๆ, FAQ ซ้ำ ๆ) — ระบุ `vendor` ไว้แล้วเพื่อเตือน
+
+### Catalog Ads · ธ.ค. 2026
+
+- TikTok for Business, *About updates to the Catalog Ads creation flow in TikTok Ads Manager*, หน้าแสดงอัปเดต ธ.ค. 2026 โดยไม่ระบุวัน, เปิดอ่าน 14 ธ.ค. 2026 — https://ads.tiktok.com/resources/help/article/about-updates-to-the-catalog-ads-creation-flow-in-tiktok-ads-manager?lang=en

@@ -46,6 +46,12 @@ Campaign   → objective + งบ (CBO) + ชื่อที่ parse ได้
 
 ---
 
+### Catalog Ads สำหรับ Smart+ Sales ปลายทาง Website
+
+- **Verified · ธ.ค. 2026:** โฆษณาที่สร้างใหม่หรือทำสำเนาและเข้าเกณฑ์ใช้ข้อมูลสินค้าจาก catalog ช่วยเลือกการส่งโฆษณา ขอบเขตตามเอกสารคือ Smart+ Sales ปลายทาง Website [TikTok Business Help Centre](https://ads.tiktok.com/resources/help/article/about-updates-to-the-catalog-ads-creation-flow-in-tiktok-ads-manager?lang=en)
+- **Verified · ธ.ค. 2026:** Carousel และ Product Card เปิดเป็นค่าเริ่มต้น ปิดได้ที่ระดับโฆษณา Product Card รองรับโฆษณาวิดีโอ [TikTok Business Help Centre](https://ads.tiktok.com/resources/help/article/about-updates-to-the-catalog-ads-creation-flow-in-tiktok-ads-manager?lang=en)
+- **Inference · 14 ธ.ค. 2026:** การทำสำเนาเพื่อทดสอบครีเอทีฟอาจเปลี่ยนรูปแบบที่ผู้ชมเห็นด้วย ควรบันทึกสถานะ Carousel และ Product Card ของทั้งสองกลุ่ม เพื่อแปลผลตามตัวแปรที่ตั้งใจทดสอบ [TikTok Business Help Centre](https://ads.tiktok.com/resources/help/article/about-updates-to-the-catalog-ads-creation-flow-in-tiktok-ads-manager?lang=en)
+
 ## 3. Smart+ vs Manual — decision table
 
 | สถานการณ์ | เลือก | เหตุผล |
