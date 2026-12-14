@@ -69,3 +69,12 @@
 - **ข้อมูลเป็นข้อมูลสาธารณะ** — อัปเดต ณ 5 ธันวาคม 2569 — มาตรฐานและการภาษีมีการเปลี่ยนแปลง — **ตรวจสอบกับแหล่งข้อมูลล่าสุดก่อนใช้งานจริง**
 - **TFRS มีลิขสิทธิ์ของ IFRS Foundation** — ฉบับแปลภาษาไทยเผยแพร่ในประเทศไทยเท่านั้น
 - อัตราภาษีและมาตรการ — โดยเฉพาะ VAT 7%, WHT 1% e-Withholding, หักลดหย่อน 200% — **ต้องตรวจสอบประกาศราชกิจจานุเบกษาฉบับสมบูรณ์**
+
+## แหล่งอัปเดต 14 ธันวาคม 2569
+
+- กรมสรรพากร, กฎกระทรวงลดอัตราภาษีหัก ณ ที่จ่ายผ่าน e-Withholding Tax, 15 ต.ค. 2569 (หน้าแสดงปรับปรุง 9 ธ.ค. 2569), เปิดอ่าน 14 ธ.ค. 2569 — https://www.rd.go.th/region/04/saraburi/85/9493.html
+- กระทรวงการคลัง, กฎกระทรวงฉบับที่ 402 (พ.ศ. 2569), ประกาศ 9 ต.ค. 2569, เปิดอ่านสำเนาข้อความจาก Thai Visa Centre 14 ธ.ค. 2569 — https://tvc.co.th/law/documents/rd-2026-ministerial-reg-402-etax-ewht-1pct
+- IFRS Foundation, *IASB decision from the December 2026 meeting*, 9 ธ.ค. 2026, เปิดอ่าน 14 ธ.ค. 2026 — https://www.ifrs.org/news-and-events/news/2026/12/iasb-decision-from-the-december-2026-meeting/
+- IFRS Foundation, *IASB proposes amendments to IFRS 18 on the presentation of tax charges that substitute for income taxes*, ธ.ค. 2026, เปิดอ่าน 14 ธ.ค. 2026 — https://www.ifrs.org/news-and-events/news/2026/12/iasb-proposes-amendments-ifrs-18-presentation-tax-charges/
+- IFRS Foundation, *IFRS for SMEs Accounting Standard—Consolidation Exception*, ออกข้อแก้ไข 30 พ.ย. 2026, เปิดอ่าน 14 ธ.ค. 2026 — https://www.ifrs.org/projects/completed-projects/2026/ifrs-for-smes-accounting-standard-consolidation-exception/
+- IFRS Foundation, *December 2026 IFRS for SMEs Accounting Standard Update*, ธ.ค. 2026, เปิดอ่าน 14 ธ.ค. 2026 — https://www.ifrs.org/supporting-implementation/2015-ifrs-for-smes-supporting-materials/sme-updates/2026/december-2026-ifrs-for-smes-accounting-standard-update/
