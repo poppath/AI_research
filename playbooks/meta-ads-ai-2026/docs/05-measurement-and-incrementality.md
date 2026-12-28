@@ -38,6 +38,12 @@
 - ตั้ง **8 events ต่อโดเมน** เรียงความสำคัญ: Purchase → Lead → ATC → InitiateCheckout → ViewContent → …
 - ถ้าตั้งผิด ลำดับ event จะถูก prioritize ผิด → optimization เพี้ยน
 
+### 1.4 Automatic Events บน Pixel เดิม (เพิ่ม 28 ธ.ค. 2026)
+
+- **Reported · 16 ธ.ค. 2026 ([Useryze](https://www.useryze.com/news/meta-automatic-events-existing-pixels-30-day-notice-opt-out-events-manager)):** Meta แจ้งผู้ลงโฆษณาบางรายว่าจะเปิด Automatic Events ให้ Pixel เดิมหลังแจ้งล่วงหน้า 30 วัน เว้นแต่ opt out ก่อน; กลุ่มที่รายงานคือ Pixel ที่เคยเปิด "Track events automatically without code" หรือถูกเลือกเข้า test; event ใหม่ที่ Meta ตรวจพบจะ live หลัง 7 วันถ้าไม่ review; Purchase ที่ Meta เพิ่มไม่มี value/currency; บาง notice ระบุวันที่ 7 ม.ค. 2027
+- **Unknown · 28 ธ.ค. 2026:** ยังเปิดหน้า Help Center ของ Meta ที่ยืนยันรายละเอียดไม่ได้ (บทความที่รายงานเองก็ระบุว่าเปิดหน้าไม่ได้) — ยึด notice ใน Events Manager ของบัญชีตัวเองเป็นหลัก
+- **Inference · 28 ธ.ค. 2026:** ก่อนวันในประกาศ ให้ export จำนวน event ตามชื่อย้อนหลัง 30 วันเป็น baseline, ตรวจหน้า Automatic events ใน Events Manager, และตรวจว่า ad set หรือ custom conversion ใดใช้ event ที่ไม่มี value; ถ้า Purchase/Lead จาก Pixel+CAPI ทำงานถูกต้องอยู่แล้ว การ opt out อาจลดความเสี่ยงที่ event ซึ่งไม่มี value ถูกใช้ใน optimization (รายงานระบุว่า Meta ไม่แก้ event ที่ตั้งเองและตัด duplicate ให้ — ยังไม่ยืนยันจาก Meta)
+
 ---
 
 ## 2. Event Taxonomy (มาตรฐานที่ควรใช้)

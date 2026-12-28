@@ -21,8 +21,12 @@
 | 1 | LINE for Business Thailand — แพ็กเกจ broadcast | A | 02, 11, METRICS | Free 300 / Basic ฿1,280/15,000 / Pro ฿1,780/35,000 (ต.ค. 2026, ไม่รวม VAT) |
 | 2 | linebot.pro — LINE Automation in Thailand 2026 | C | 02, 11 | จุดตัด 20,000 messages; MyCustomer ฿369 (ฟรีบน Pro); OA Chat Package ฿555 |
 | 3 | relevantaudience.com — LINE OA service Bangkok | C | 02 | setup ฿8,000–25,000; จัดการ ฿15,000–50,000/เดือน |
-| 4 | idmcouncil.com — LINE OA 2026 ฟีเจอร์ใหม่ | C | 02 | verified ฿888 ครั้งเดียว; Premium ID ฿444/ปี |
+| 4 | idmcouncil.com — LINE OA 2026 ฟีเจอร์ใหม่ | C | 02 | verified ฿888 ครั้งเดียว; Premium ID ฿444/ปี (ใช้ถึงรอบ ม.ค. 2570 เท่านั้น — ดู #52) |
 | 5 | makewebeasy.com — LINE OA package | C | 02 | ยืนยันโครงแพ็กเกจเดียวกับ LINE |
+| 49 | LINE for Business Thailand — [ประกาศสำคัญเกี่ยวกับการให้บริการ Reply API](https://lineforbusiness.com/th/news/20261030) · ประกาศ 30 ต.ค. 2026 · เปิดอ่าน 28 ธ.ค. 2026 | A | 02, 11, METRICS | ตั้งแต่ 1 ก.พ. 2570 Reply API ฟรี 25,000 ข้อความ/เดือน ไม่ทบ; Unlimited ฿5,000/เดือน; ลงทะเบียนผ่าน Agency Partner |
+| 50 | LINE for Business Thailand — [Reply API เปลี่ยนแปลงอะไรบ้าง? สรุป 5 เรื่อง](https://lineforbusiness.com/th/news/20261030-WJF) · หน้าแสดง 9 พ.ย. 2026 · เปิดอ่าน 28 ธ.ค. 2026 | A | 02 | auto-response ใน LINE OA Manager ไม่ได้รับผลกระทบ |
+| 51 | LINE for Business Thailand — [ขั้นตอนการลงทะเบียนและเปิดใช้งาน Reply API](https://lineforbusiness.com/th/news/20261221) · ประกาศ 21 ธ.ค. 2026 · เปิดอ่าน 28 ธ.ค. 2026 | A | 02, 11 | ขั้นตอนลงทะเบียน, Sellsuki สำหรับ Unlimited, ตรวจปริมาณที่ Insight > Message; ไม่ระบุผลหากไม่ลงทะเบียน |
+| 52 | LINE for Business Thailand — [ประกาศปรับค่าบริการ Premium ID](https://lineforbusiness.com/th/news/20261201) · ประกาศ 24 ธ.ค. 2026 · เปิดอ่าน 28 ธ.ค. 2026 | A | 02, 11, METRICS | 1 ก.พ. 2570: ฿444→฿888/ปี (Web/Android, ไม่รวม VAT); ฿459→฿899/ปี (iOS) |
 
 ## line-oa-features / rich-menu
 | # | แหล่ง | Tier | ใช้ในบท | สาระสำคัญ |

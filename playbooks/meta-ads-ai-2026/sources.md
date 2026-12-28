@@ -81,6 +81,7 @@
 | ★★ | GrowthMarketer — Is Your ROAS Real? | lift vs geo holdout vs MMM, calibration factor |
 | ★★ | AdAmigo — How Meta Lift Tests Measure Incrementality | lift thresholds, holdout 10–20%, 2–4 สัปดาห์ |
 | ★ | Chartlex — Meta CAPI for Music 2026 | CAPI +13–19% attributed conversions (case) |
+| ★ | Useryze News — [Meta will turn on automatic events for some existing Pixels unless you opt out](https://www.useryze.com/news/meta-automatic-events-existing-pixels-30-day-notice-opt-out-events-manager) · 16 ธ.ค. 2026 · เปิดอ่าน 28 ธ.ค. 2026 | Reported: Automatic Events บน Pixel เดิม, แจ้ง 30 วัน, review 7 วัน; ผู้เขียนเปิดหน้า Meta ไม่ได้ จึงยังไม่ Verified |
 
 ---
 

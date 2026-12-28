@@ -151,6 +151,17 @@
     {
       "candidates": [
         {
+          "line": 25,
+          "status": "candidate_unreviewed",
+          "text": "- **Verified · เนื้อหาหน้า Help เปิดอ่าน 28 ธ.ค. 2026 (Reported พบ ~19 ธ.ค. 2026):** lead form แบบ creative format (form เป็นตัวโฆษณา) ต้อง spend เกิน $1,000 ระดับบัญชี หรือเกิน $15,000 รวมทุกบัญชี, ผ่าน Advertiser verification, ใช้ RSA, conversion-focused bidding และ optimize ไปที่ \"Submit lead form (Google hosted)\"; ใช้ได้กับ Search และ Performance Max; หมวด sensitive ไม่มีสิทธิ์ [S11]"
+        }
+      ],
+      "path": "playbooks/google-ads-search-demand-2026/01-playbook.md",
+      "sha256": "6fed66b3f382297e1e37835ac59a86b185facbf07af46f411f4477c53b975d32"
+    },
+    {
+      "candidates": [
+        {
           "line": 18,
           "status": "candidate_unreviewed",
           "text": "ราคา net ฿1,000; CM2 หลัง costs ก่อน media ฿300 → break-even ad cost/order ฿300 และ break-even revenue/ad spend ≈ 3.33× หาก revenue และ CM2 ใช้ฐานเดียวกัน ไม่มี fixed costs/return นอกสมมติฐาน; target จริงต้องเผื่อความเสี่ยงและกำไร. Platform ROAS ไม่ใช่ incremental ROAS"
@@ -178,6 +189,17 @@
     {
       "candidates": [
         {
+          "line": 31,
+          "status": "candidate_unreviewed",
+          "text": "- **Verified (platform guidance, ไม่ใช่ benchmark) · หน้าไม่ระบุวันที่ เปิดอ่าน 28 ธ.ค. 2026 (Reported ปรับ ~17 ธ.ค. 2026):** Google แนะนำ \"Keep budget and target edits within ±20% every 5–7 days\", ให้ campaign ถึง 50 conversions โดยไม่แก้ตามใจ, งบอย่างน้อย 10x Target CPA สำหรับ Target strategies หรือ $100+/วันสำหรับ Maximize, และรอ asset อย่างน้อย 14 วันก่อน pause [S14]"
+        }
+      ],
+      "path": "playbooks/google-ads-search-demand-2026/04-planning-measurement.md",
+      "sha256": "0c97bf108af362470188d6f204c11946985b30c842272b37f3aedb3dedfe0ac6"
+    },
+    {
+      "candidates": [
+        {
           "line": 3,
           "status": "candidate_unreviewed",
           "text": "ทุก metric ระบุช่วงเวลา, market, source, owner, numerator, denominator และการจัดการ cancellations/refunds; denominator เป็นศูนย์รายงาน N/A ไม่ใช่ 0%; ตั้ง target ตามธุรกิจ ไม่ใช้เลขสมมติเป็น benchmark"
@@ -185,6 +207,17 @@
       ],
       "path": "playbooks/google-ads-search-demand-2026/METRICS.md",
       "sha256": "e4412bd8462d7f2a5876ee68bd1ef41874aead272971aa8629dfaba043d8bf47"
+    },
+    {
+      "candidates": [
+        {
+          "line": 24,
+          "status": "candidate_unreviewed",
+          "text": "- [S14] Google Ads, [The YouTube performance guide: Demand Gen](https://support.google.com/google-ads/answer/10547315?hl=en) · platform guidance/global, USD · ±20% ทุก 5–7 วัน; ไม่ใช่ benchmark ไทย"
+        }
+      ],
+      "path": "playbooks/google-ads-search-demand-2026/SOURCES.md",
+      "sha256": "c8368d4aca191e163b42322005a65e722da35c6d70aa785955427302d6a82c89"
     },
     {
       "candidates": [
@@ -348,96 +381,111 @@
         {
           "line": 24,
           "status": "candidate_unreviewed",
-          "text": "| Premium (Green shield) | ~฿444–459/ปี + เงื่อนไข | สิทธิ์เพิ่ม, ยืนยันระดับสูง | แบรนด์ใหญ่/บริการการเงิน |"
+          "text": "| Premium (Green shield) | ~฿444–459/ปี + เงื่อนไข (ตัวเลขเดิมจาก vendor; ยังไม่ได้ตรวจว่าเป็นค่า Premium ID หรือไม่) | สิทธิ์เพิ่ม, ยืนยันระดับสูง | แบรนด์ใหญ่/บริการการเงิน |"
         },
         {
-          "line": 26,
+          "line": 28,
           "status": "candidate_unreviewed",
-          "text": "> **Premium ID** (@yourshop) ~฿444/ปี — เปลี่ยนไม่ได้ภายใน 1 ปี → เลือกให้ดีตั้งแต่แรก"
+          "text": "> - **Verified · ประกาศ 24 ธ.ค. 2026 · เปิดอ่าน 28 ธ.ค. 2026:** ตั้งแต่ 1 ก.พ. 2570 (2027) ค่า Premium ID ผ่าน Web/Android จาก ฿444/ปี เป็น ฿888/ปี (ยังไม่รวม VAT); ผ่าน iOS จาก ฿459/ปี เป็น ฿899/ปี (ไม่รวมค่าใช้จ่ายตามโครงสร้างราคาของ Apple); รอบสมัครหรือต่ออายุภายใน ม.ค. 2570 ยังใช้อัตราเดิม [LINE for Business](https://lineforbusiness.com/th/news/20261201)"
         },
         {
-          "line": 36,
+          "line": 29,
           "status": "candidate_unreviewed",
-          "text": "| ร้านเล็ก | 250 | 1 all | 250 | Free | ฿0 |"
-        },
-        {
-          "line": 37,
-          "status": "candidate_unreviewed",
-          "text": "| ร้านเสริมสวย | 1,500 | 2 all | 3,000 | Basic | ฿1,280 |"
-        },
-        {
-          "line": 38,
-          "status": "candidate_unreviewed",
-          "text": "| คลินิก | 4,000 | 1 all + 2 targeted (1,000) | 6,000 | Basic | ฿1,280 |"
-        },
-        {
-          "line": 39,
-          "status": "candidate_unreviewed",
-          "text": "| รถยนต์ | 6,000 | 2 all + 1 targeted (2,000) | 14,000 | Basic | ฿1,280 |"
+          "text": "> - *แก้ 28 ธ.ค. 2026:* เดิมระบุ \"~฿444/ปี\" โดยไม่มีวันหมดอายุ อ้าง vendor (SOURCES #4); ราคานี้ใช้ถึงรอบ ม.ค. 2570 เท่านั้น"
         },
         {
           "line": 40,
           "status": "candidate_unreviewed",
-          "text": "| Online shop | 8,000 | 3 all | 24,000 | Pro | ฿1,780 |"
+          "text": "| ร้านเล็ก | 250 | 1 all | 250 | Free | ฿0 |"
         },
         {
           "line": 41,
           "status": "candidate_unreviewed",
-          "text": "| Retail chain | 20,000 | 2 all | 40,000 | Pro + 5,000 เกิน | ฿1,780 + ฿300 = ฿2,080 |"
+          "text": "| ร้านเสริมสวย | 1,500 | 2 all | 3,000 | Basic | ฿1,280 |"
+        },
+        {
+          "line": 42,
+          "status": "candidate_unreviewed",
+          "text": "| คลินิก | 4,000 | 1 all + 2 targeted (1,000) | 6,000 | Basic | ฿1,280 |"
+        },
+        {
+          "line": 43,
+          "status": "candidate_unreviewed",
+          "text": "| รถยนต์ | 6,000 | 2 all + 1 targeted (2,000) | 14,000 | Basic | ฿1,280 |"
+        },
+        {
+          "line": 44,
+          "status": "candidate_unreviewed",
+          "text": "| Online shop | 8,000 | 3 all | 24,000 | Pro | ฿1,780 |"
         },
         {
           "line": 45,
           "status": "candidate_unreviewed",
+          "text": "| Retail chain | 20,000 | 2 all | 40,000 | Pro + 5,000 เกิน | ฿1,780 + ฿300 = ฿2,080 |"
+        },
+        {
+          "line": 49,
+          "status": "candidate_unreviewed",
           "text": "- ถ้าจะซื้อ MyCustomer CRM (฿369) อยู่แล้ว → **Pro คุ้มตั้งแต่ ~16,310 messages**"
         },
         {
-          "line": 48,
+          "line": 52,
           "status": "candidate_unreviewed",
           "text": "> ⚠️ ตัวเลขแพ็กเกจ ณ ต.ค. 2026 (ไม่รวม VAT 7%) — LINE ปรับราคาหลายครั้งแล้ว ต้องเช็คหน้า LINE for Business ไทยก่อนตั้งงบ"
         },
         {
-          "line": 53,
+          "line": 60,
+          "status": "candidate_unreviewed",
+          "text": "| เกินโควตา | แพ็กเกจ Unlimited ฿5,000/เดือน ผ่าน Agency Partner (ประกาศระบุ Sellsuki สำหรับบัญชีออนไลน์); ประกาศไม่ระบุว่ารวม VAT หรือไม่ | Verified · 21 ธ.ค. 2026 |"
+        },
+        {
+          "line": 70,
+          "status": "candidate_unreviewed",
+          "text": "2. ถ้าต่ำกว่า 25,000 อย่างมีระยะห่าง ให้ลงทะเบียนใช้โควตาฟรี; ถ้าใกล้หรือเกิน ให้เทียบ ฿5,000/เดือน กับทางเลือก เช่น ย้ายคำถามซ้ำไป auto-response หรือ rich menu"
+        },
+        {
+          "line": 77,
           "status": "candidate_unreviewed",
           "text": "**โครงที่ใช้ได้ (≤3 bubble):**"
         },
         {
-          "line": 71,
+          "line": 95,
           "status": "candidate_unreviewed",
           "text": "- 1 หน้าจอ ≤ 6 ปุ่ม, แนะนำ 4"
         },
         {
-          "line": 72,
+          "line": 96,
           "status": "candidate_unreviewed",
           "text": "- ปุ่มที่กดแล้วต้องไปถึงใน ≤ 2 แตะ"
         },
         {
-          "line": 81,
+          "line": 105,
           "status": "candidate_unreviewed",
           "text": "- เป้าเวลาตอบ: business hours ≤ 1 ชม. · นอกเวลา ตอบครั้งแรกอัตโนมัติแล้วตั้ง SLA"
         },
         {
-          "line": 115,
+          "line": 139,
           "status": "candidate_unreviewed",
           "text": "vl_high (AOV ≥ 2× ค่าเฉลี่ย) / vl_low"
         },
         {
-          "line": 121,
+          "line": 145,
           "status": "candidate_unreviewed",
           "text": "3. tag ที่ไม่ถูกใช้ 90 วัน → ลบ"
         },
         {
-          "line": 123,
+          "line": 147,
           "status": "candidate_unreviewed",
           "text": "5. Manual tag ≤ 300 แท็กต่อแชท (ตามข้อจำกัดของ OA Chat Package)"
         },
         {
-          "line": 165,
+          "line": 189,
           "status": "candidate_unreviewed",
           "text": "- ❌ tag ด้วยมือโดยไม่มีมาตรฐาน → ข้อมูลใช้ไม่ได้ใน 3 เดือน"
         }
       ],
       "path": "playbooks/line-crm-retention-2026/02-line-oa-foundation.md",
-      "sha256": "65b53a2f4e73be9fd4ffb8cb23ab6f3196a5448dfd421f86c98c6580a45b079b"
+      "sha256": "7fe0a6a3e87050678e4e29c705de20b939b4e1e85fe438b99d0bf9de9c2dddaf"
     },
     {
       "candidates": [
@@ -1387,51 +1435,56 @@
         {
           "line": 25,
           "status": "candidate_unreviewed",
-          "text": "| Premium ID | ~฿444–459/ปี | @yourbrand |"
+          "text": "| Premium ID | ~฿444–459/ปี ถึงรอบ ม.ค. 2570; ตั้งแต่ 1 ก.พ. 2570 ฿888/ปี (Web/Android, ไม่รวม VAT) หรือ ฿899/ปี (iOS) — Verified, ประกาศ LINE 24 ธ.ค. 2026 | @yourbrand |"
         },
         {
-          "line": 27,
+          "line": 26,
           "status": "candidate_unreviewed",
-          "text": "**ชุดที่แนะนำสำหรับ SME ที่จริงจัง:** Pro (฿1,780) + OA Chat Package (฿555) = **฿2,335/เดือน** ≈ ฿28,000/ปี"
+          "text": "| Reply API (chatbot/webhook ตอบกลับ) | ตั้งแต่ 1 ก.พ. 2570: ฟรี 25,000 ข้อความ/เดือน ต้องลงทะเบียน; Unlimited ฿5,000/เดือน ผ่าน Agency Partner — Verified, ประกาศ LINE 30 ต.ค. และ 21 ธ.ค. 2026 | ดูบท 02 ขั้น 2b |"
         },
         {
           "line": 28,
           "status": "candidate_unreviewed",
+          "text": "**ชุดที่แนะนำสำหรับ SME ที่จริงจัง:** Pro (฿1,780) + OA Chat Package (฿555) = **฿2,335/เดือน** ≈ ฿28,000/ปี"
+        },
+        {
+          "line": 29,
+          "status": "candidate_unreviewed",
           "text": "เทียบกับงบ TikTok 2–3 วัน — คุ้มที่สุดใน stack ทั้งหมด"
         },
         {
-          "line": 47,
+          "line": 48,
           "status": "candidate_unreviewed",
           "text": "5. ทดลอง 30 วันก่อนผูกสัญญาปี"
         },
         {
-          "line": 62,
+          "line": 63,
           "status": "candidate_unreviewed",
           "text": "| Implementation | ฿30,000–150,000 (chatbot custom) |"
         },
         {
-          "line": 63,
+          "line": 64,
           "status": "candidate_unreviewed",
           "text": "| ค่าออกแบบ rich menu / asset | ฿1,500–5,000 ต่อชุด |"
         },
         {
-          "line": 64,
+          "line": 65,
           "status": "candidate_unreviewed",
           "text": "| ค่าดูแลรายเดือน | 15–30% ของค่า implement |"
         },
         {
-          "line": 136,
+          "line": 137,
           "status": "candidate_unreviewed",
           "text": "- [ ] ไม่มีเงื่อนไขผูก 24 เดือนโดยไม่มี exit"
         },
         {
-          "line": 148,
+          "line": 149,
           "status": "candidate_unreviewed",
           "text": "- ❌ จ่าย enterprise tool แต่ใช้ 20%"
         }
       ],
       "path": "playbooks/line-crm-retention-2026/11-tools-stack.md",
-      "sha256": "1479efe71ed3191d8819f6f1c17ab559fc1b53a4bd60a7a7b8f8cfbd312a99dd"
+      "sha256": "7e763872946cad1841affbe339a1a0b029b69ca1cbefab5155f6a3dfb7c8b5a8"
     },
     {
       "candidates": [
@@ -1650,101 +1703,106 @@
         {
           "line": 110,
           "status": "candidate_unreviewed",
-          "text": "**Add-ons:** OA Chat Package ฿555/เดือน · Verified badge ฿888 ครั้งเดียว · Premium ID ~฿444–459/ปี"
+          "text": "**Add-ons:** OA Chat Package ฿555/เดือน · Verified badge ฿888 ครั้งเดียว · Premium ID ~฿444–459/ปี (ถึงรอบ ม.ค. 2570; ตั้งแต่ 1 ก.พ. 2570 ฿888/ปี Web/Android ไม่รวม VAT, ฿899/ปี iOS — Verified, LINE 24 ธ.ค. 2026)"
         },
         {
-          "line": 118,
+          "line": 112,
           "status": "candidate_unreviewed",
-          "text": "| CPM (mass) | ~฿15 | `[vendor]` |"
-        },
-        {
-          "line": 119,
-          "status": "candidate_unreviewed",
-          "text": "| CPM (premium placement) | ฿50–200 | `[vendor]` |"
+          "text": "**Reply API ตั้งแต่ 1 ก.พ. 2570:** ฟรี 25,000 ข้อความ/เดือน ต่อ OA (ไม่ทบ), ต้องลงทะเบียน; Unlimited ฿5,000/เดือน — Verified, LINE 30 ต.ค./21 ธ.ค. 2026; ติดตามจำนวนข้อความตอบกลับรายเดือนเป็น guardrail"
         },
         {
           "line": 120,
           "status": "candidate_unreviewed",
-          "text": "| งบขั้นต่ำ/วัน | ~฿500 | `[vendor]` |"
+          "text": "| CPM (mass) | ~฿15 | `[vendor]` |"
         },
         {
           "line": 121,
           "status": "candidate_unreviewed",
-          "text": "| งบขั้นต่ำที่อ่านผลได้ | ฿10,000–25,000/เดือน | `[vendor]` |"
+          "text": "| CPM (premium placement) | ฿50–200 | `[vendor]` |"
         },
         {
           "line": 122,
           "status": "candidate_unreviewed",
+          "text": "| งบขั้นต่ำ/วัน | ~฿500 | `[vendor]` |"
+        },
+        {
+          "line": 123,
+          "status": "candidate_unreviewed",
+          "text": "| งบขั้นต่ำที่อ่านผลได้ | ฿10,000–25,000/เดือน | `[vendor]` |"
+        },
+        {
+          "line": 124,
+          "status": "candidate_unreviewed",
           "text": "| CPF | ฿30–80 | `[est]` |"
         },
         {
-          "line": 132,
+          "line": 134,
           "status": "candidate_unreviewed",
           "text": "| Chat → close (ผู้ที่ทักเข้ามา) | 85–98% | `[vendor]` ⚠️ ไม่ใช่ funnel CR |"
         },
         {
-          "line": 133,
+          "line": 135,
           "status": "candidate_unreviewed",
           "text": "| Chat → order (ทั้งระบบ) | 15–25% | `[est]` |"
         },
         {
-          "line": 137,
+          "line": 139,
           "status": "candidate_unreviewed",
           "text": "> ⚠️ 85–98% วัดจากคนที่ทักเข้ามาแล้วเท่านั้น อย่าเอาไปเทียบกับ CR ของ landing page"
         },
         {
-          "line": 145,
+          "line": 147,
           "status": "candidate_unreviewed",
           "text": "| % ลูกค้าที่มี tag ครบ 3 มิติ | > 80% |"
         },
         {
-          "line": 146,
+          "line": 148,
           "status": "candidate_unreviewed",
           "text": "| % ข้อความแบบ segmented | > 70% |"
         },
         {
-          "line": 147,
+          "line": 149,
           "status": "candidate_unreviewed",
           "text": "| Tag completeness ของทีมแชท | ≥ 80% |"
         },
         {
-          "line": 148,
+          "line": 150,
           "status": "candidate_unreviewed",
           "text": "| Segment ที่ block > 8% | ต้องลดความถี่ทันที |"
         },
         {
-          "line": 158,
+          "line": 160,
           "status": "candidate_unreviewed",
           "text": "| ระยะเวลาคืนทุน | ทันที (ถ้า ROAS ดี) | 30–90 วัน |"
         },
         {
-          "line": 165,
+          "line": 167,
           "status": "candidate_unreviewed",
           "text": "70%  performance media (TikTok/Meta) — หาลูกค้าใหม่"
         },
         {
-          "line": 166,
+          "line": 168,
           "status": "candidate_unreviewed",
           "text": "20%  retention (LINE + flow + content) — ทำกำไร"
         },
         {
-          "line": 167,
+          "line": 169,
           "status": "candidate_unreviewed",
           "text": "10%  test (ช่องทาง/creators ใหม่)"
         },
         {
-          "line": 175,
+          "line": 177,
           "status": "candidate_unreviewed",
           "text": "- benchmark retention ส่วนใหญ่มาจาก **DTC ตะวันตก** — ตลาดไทยมี COD สูง, return สูง (fashion 20–30%), marketplace fee 5–8%"
         },
         {
-          "line": 178,
+          "line": 180,
           "status": "candidate_unreviewed",
           "text": "- **กฎ 90 วัน:** ตัวเลขใดในไฟล์นี้อายุเกิน 90 วันต้อง re-verify ก่อนใช้ตัดสินใจงบ"
         }
       ],
       "path": "playbooks/line-crm-retention-2026/METRICS.md",
-      "sha256": "2c8aac3b80ecce776d8bf2c8501aac2e18fe013460c2e680013cbcd326a2d0ce"
+      "sha256": "20175f14a1a909466775b43bfb9393d2f505b5e221c1334d582a6d53627c6c4d"
     },
     {
       "candidates": [
@@ -1766,136 +1824,146 @@
         {
           "line": 24,
           "status": "candidate_unreviewed",
-          "text": "| 4 | idmcouncil.com — LINE OA 2026 ฟีเจอร์ใหม่ | C | 02 | verified ฿888 ครั้งเดียว; Premium ID ฿444/ปี |"
+          "text": "| 4 | idmcouncil.com — LINE OA 2026 ฟีเจอร์ใหม่ | C | 02 | verified ฿888 ครั้งเดียว; Premium ID ฿444/ปี (ใช้ถึงรอบ ม.ค. 2570 เท่านั้น — ดู #52) |"
         },
         {
-          "line": 31,
+          "line": 26,
+          "status": "candidate_unreviewed",
+          "text": "| 49 | LINE for Business Thailand — [ประกาศสำคัญเกี่ยวกับการให้บริการ Reply API](https://lineforbusiness.com/th/news/20261030) · ประกาศ 30 ต.ค. 2026 · เปิดอ่าน 28 ธ.ค. 2026 | A | 02, 11, METRICS | ตั้งแต่ 1 ก.พ. 2570 Reply API ฟรี 25,000 ข้อความ/เดือน ไม่ทบ; Unlimited ฿5,000/เดือน; ลงทะเบียนผ่าน Agency Partner |"
+        },
+        {
+          "line": 29,
+          "status": "candidate_unreviewed",
+          "text": "| 52 | LINE for Business Thailand — [ประกาศปรับค่าบริการ Premium ID](https://lineforbusiness.com/th/news/20261201) · ประกาศ 24 ธ.ค. 2026 · เปิดอ่าน 28 ธ.ค. 2026 | A | 02, 11, METRICS | 1 ก.พ. 2570: ฿444→฿888/ปี (Web/Android, ไม่รวม VAT); ฿459→฿899/ปี (iOS) |"
+        },
+        {
+          "line": 35,
           "status": "candidate_unreviewed",
           "text": "| 7 | mcixagency.com — LINE OA for Thai retail 2026 | C | 02 | journey 12 สัปดาห์; use case แยกตาม vertical |"
         },
         {
-          "line": 32,
+          "line": 36,
           "status": "candidate_unreviewed",
           "text": "| 8 | sphereagency.com — LINE OA setup guide Thailand | C | 02, 06 | open rate เป้า 60%+; block rate < 5%; 2–4 broadcast/เดือน |"
         },
         {
-          "line": 40,
+          "line": 44,
           "status": "candidate_unreviewed",
           "text": "| 12 | redclawey.com — LINE Ads Platform Guide 2026 | C | 03 | โครงทดสอบ 3–5 ad group; ห้ามแก้ 3 วันแรก; +20–30%/3 วัน |"
         },
         {
-          "line": 41,
+          "line": 45,
           "status": "candidate_unreviewed",
           "text": "| 13 | everydaymarketing.co — LINE Marketing 2026 | C | 01, 03, 08 | CPM เฉลี่ย ~฿15; chat commerce 85–98%; allocation 40/25/25/10 |"
         },
         {
-          "line": 42,
+          "line": 46,
           "status": "candidate_unreviewed",
           "text": "| 14 | tumwebsme.com — LINE Ads for SME | C | 03 | daily budget ตั้งได้ถึงสตางค์; ตัวอย่าง ฿300–500/วัน |"
         },
         {
-          "line": 43,
+          "line": 47,
           "status": "candidate_unreviewed",
           "text": "| 15 | phoenixmedia.co.th — costs of ads Thailand | C | 03 | CPM ~฿15, CPV ~฿1.22; ต้องผ่าน agency |"
         },
         {
-          "line": 44,
+          "line": 48,
           "status": "candidate_unreviewed",
           "text": "| 16 | nipa.co.th — LINE Ads packages | C | 03 | ขั้นต่ำ ฿500/วัน; CPM premium ฿50–200 |"
         },
         {
-          "line": 50,
+          "line": 54,
           "status": "candidate_unreviewed",
           "text": "| 18 | lineforbusiness.com — MyCustomer CRM คู่มือ | A | 08 | ฿369/เดือน, ทดลอง 30 วัน, ฟรีบน Pro; 5 วิธีให้ point |"
         },
         {
-          "line": 56,
+          "line": 60,
           "status": "candidate_unreviewed",
           "text": "| 20 | LINE Thailand (อ้างผ่าน everydaymarketing) | C | 07 | chat commerce + MyShop + LINE Pay ปิดยอด 85–98% (vendor claim) |"
         },
         {
-          "line": 57,
+          "line": 61,
           "status": "candidate_unreviewed",
           "text": "| 21 | marketingagency.sg — LINE advertising SEA | C | 07 | LINE Shopping / MyShop สำคัญในไทย; CPM ไทย ฿30–80 |"
         },
         {
-          "line": 63,
+          "line": 67,
           "status": "candidate_unreviewed",
           "text": "| 23 | trylexsis.com — Ecommerce Retention Benchmarks 2026 | B | 01, 09, METRICS | retention เฉลี่ย 30%, top 10% 62%; RPR 28.2%; repeat customer spend +67% |"
         },
         {
-          "line": 64,
+          "line": 68,
           "status": "candidate_unreviewed",
           "text": "| 24 | ask-luca.com — LTV:CAC benchmarks | C | 01, 09 | retention-led 4.2:1 vs acquisition 1.8:1; RPR 20–30% เฉลี่ย, 35–45% มี flow |"
         },
         {
-          "line": 65,
+          "line": 69,
           "status": "candidate_unreviewed",
           "text": "| 25 | eightx.co — cohort analysis 2026 | C | 05, 09 | m1 repeat 35–42%; m3 22–25%; beauty 90-day 30–40%; supplements 35–50% |"
         },
         {
-          "line": 66,
+          "line": 70,
           "status": "candidate_unreviewed",
           "text": "| 26 | usedaymark.io — D2C benchmarks 2026 | B | 09, METRICS | RPR ~19%; consumables 25–40%; apparel 12–17%; LTV:CAC 2.5–4:1 |"
         },
         {
-          "line": 68,
+          "line": 72,
           "status": "candidate_unreviewed",
           "text": "| 28 | layerfive.com — ecommerce analytics DTC | C | 09 | CAC payback < 90 วัน; MER 2.5–4×; 60-day repeat เป็น leading indicator |"
         },
         {
-          "line": 74,
+          "line": 78,
           "status": "candidate_unreviewed",
           "text": "| 30 | Klaviyo (อ้างผ่าน digitalapplied) — flows benchmarks 2026 | B | 05 | flows = ~41% ของ email revenue จาก 5.3% ของ sends |"
         },
         {
-          "line": 75,
+          "line": 79,
           "status": "candidate_unreviewed",
           "text": "| 31 | research.stripo.email — Email Automation Benchmarks 2026 | B | 05 | welcome open 35%, conv 2.11%, cart 3.33%; 4 core flows = +320% rev/email |"
         },
         {
-          "line": 76,
+          "line": 80,
           "status": "candidate_unreviewed",
           "text": "| 32 | bsandco.us — Klaviyo flow benchmarks (14 แบรนด์) | C | 05 | welcome median CR 4.37%; post-purchase open 51.3% |"
         },
         {
-          "line": 77,
+          "line": 81,
           "status": "candidate_unreviewed",
           "text": "| 33 | sendx.io — ecommerce flows 2026 | C | 05 | automated RPR $2.87 vs campaign $0.18 |"
         },
         {
-          "line": 78,
+          "line": 82,
           "status": "candidate_unreviewed",
           "text": "| 34 | darkroomagency.com — email benchmarks 2026 | C | 05 | flow revenue 58–65% ของ email revenue; welcome conv 12–18% (P90) |"
         },
         {
-          "line": 79,
+          "line": 83,
           "status": "candidate_unreviewed",
           "text": "| 35 | digitalapplied.com — welcome sequence 2026 | C | 05 | 3–7 email series; +90% orders vs single email |"
         },
         {
-          "line": 101,
+          "line": 105,
           "status": "candidate_unreviewed",
           "text": "| 45 | linebusinessconnect.com — LINE Ads Thailand | C | 01 | ผู้ใช้ LINE ไทย ~56M; ขั้นต่ำ ฿1,000/เดือน |"
         },
         {
-          "line": 102,
+          "line": 106,
           "status": "candidate_unreviewed",
           "text": "| 46 | adsterra.com — advertising in Thailand 2026 | C | 01 | ~92% ของคนไทยใช้ LINE รายสัปดาห์; LINE Ads CPM ฿50–200 premium |"
         },
         {
-          "line": 103,
+          "line": 107,
           "status": "candidate_unreviewed",
           "text": "| 47 | sphereagency.com — social media pricing Thailand 2026 | C | 03, 11 | LINE OA management ฿10,000–40,000/เดือน; LINE Ads ขั้นต่ำ ฿10–25K/เดือน |"
         },
         {
-          "line": 115,
+          "line": 119,
           "status": "candidate_unreviewed",
           "text": "2. **85–98% chat commerce conversion** เป็นตัวเลขที่ถูกอ้างซ้ำโดยไม่มีระเบียบวิธี → อย่าใส่ deck โดยไม่ระบุที่มา"
         }
       ],
       "path": "playbooks/line-crm-retention-2026/SOURCES.md",
-      "sha256": "364c102f8fa14813d042acbf5e6d82750e81a56fa2a5789a8f71db4f3393b607"
+      "sha256": "b60bc2afa39c93ee12e6e12ea516cb4a924bb9bc6d996ca81635770a775d7b3c"
     },
     {
       "candidates": [
@@ -2542,98 +2610,108 @@
           "text": "**Recovery**: CAPI กู้ conversion ที่หายได้ราว **15–25%** (บางกรณีถึง 30%) และ Meta อ้างว่า CAPI เพิ่ม attributed conversions ได้ 13–19%"
         },
         {
-          "line": 66,
+          "line": 43,
+          "status": "candidate_unreviewed",
+          "text": "- **Reported · 16 ธ.ค. 2026 ([Useryze](https://www.useryze.com/news/meta-automatic-events-existing-pixels-30-day-notice-opt-out-events-manager)):** Meta แจ้งผู้ลงโฆษณาบางรายว่าจะเปิด Automatic Events ให้ Pixel เดิมหลังแจ้งล่วงหน้า 30 วัน เว้นแต่ opt out ก่อน; กลุ่มที่รายงานคือ Pixel ที่เคยเปิด \"Track events automatically without code\" หรือถูกเลือกเข้า test; event ใหม่ที่ Meta ตรวจพบจะ live หลัง 7 วันถ้าไม่ review; Purchase ที่ Meta เพิ่มไม่มี value/currency; บาง notice ระบุวันที่ 7 ม.ค. 2027"
+        },
+        {
+          "line": 45,
+          "status": "candidate_unreviewed",
+          "text": "- **Inference · 28 ธ.ค. 2026:** ก่อนวันในประกาศ ให้ export จำนวน event ตามชื่อย้อนหลัง 30 วันเป็น baseline, ตรวจหน้า Automatic events ใน Events Manager, และตรวจว่า ad set หรือ custom conversion ใดใช้ event ที่ไม่มี value; ถ้า Purchase/Lead จาก Pixel+CAPI ทำงานถูกต้องอยู่แล้ว การ opt out อาจลดความเสี่ยงที่ event ซึ่งไม่มี value ถูกใช้ใน optimization (รายงานระบุว่า Meta ไม่แก้ event ที่ตั้งเองและตัด duplicate ให้ — ยังไม่ยืนยันจาก Meta)"
+        },
+        {
+          "line": 72,
           "status": "candidate_unreviewed",
           "text": "| Click-through | 7 วัน | ค่าเริ่มต้นสำหรับ ecom/lead |"
         },
         {
-          "line": 67,
+          "line": 73,
           "status": "candidate_unreviewed",
           "text": "| View-through | 1 วัน | ค่าเริ่มต้น; อย่าขยายเกิน 1 วัน |"
         },
         {
-          "line": 76,
+          "line": 82,
           "status": "candidate_unreviewed",
           "text": "| **Modeled conversions** | ตัวเลขเปลี่ยนแม้ไม่แก้อะไร | ดู trend 7 วัน ไม่ใช่วันเดียว |"
         },
         {
-          "line": 91,
+          "line": 97,
           "status": "candidate_unreviewed",
           "text": "| **Pause test** | หยุดแคมเปญ 7–14 วันแล้วยอดหายไหม | รบกวนธุรกิจ; เหมาะแคมเปญเล็ก |"
         },
         {
-          "line": 100,
+          "line": 106,
           "status": "candidate_unreviewed",
           "text": "| CAPI + EMQ | ≥ 6.0 (เข้มกว่านี้ดี) |"
         },
         {
-          "line": 101,
+          "line": 107,
           "status": "candidate_unreviewed",
           "text": "| Conversion ขั้นต่ำ | ~100–500 conversions ในช่วงทดสอบ (ยิ่งมากยิ่งอ่านละเอียด) |"
         },
         {
-          "line": 102,
+          "line": 108,
           "status": "candidate_unreviewed",
           "text": "| ระยะเวลา | 2–4 สัปดาห์ |"
         },
         {
-          "line": 103,
+          "line": 109,
           "status": "candidate_unreviewed",
           "text": "| Holdout | 10–20% ของ audience |"
         },
         {
-          "line": 104,
+          "line": 110,
           "status": "candidate_unreviewed",
           "text": "| งบ | บางกรณี ≥ 50,000 USD สำหรับ user-level study; ถ้าน้อยกว่านั้นใช้ geo-lift |"
         },
         {
-          "line": 111,
+          "line": 117,
           "status": "candidate_unreviewed",
           "text": "| > 15% | มีผลเชิงสาเหตุชัด | สเกลได้อย่างมั่นใจ |"
         },
         {
-          "line": 112,
+          "line": 118,
           "status": "candidate_unreviewed",
           "text": "| 8–15% | สัญญาณดี | คงไว้ + ปรับครีเอทีฟ |"
         },
         {
-          "line": 113,
+          "line": 119,
           "status": "candidate_unreviewed",
           "text": "| 3–8% | อ่อน/กำกวม | ตรวจ targeting/offer |"
         },
         {
-          "line": 114,
+          "line": 120,
           "status": "candidate_unreviewed",
           "text": "| < 3% หรือลบ | แทบไม่มี incremental | พิจารณาโครงสร้างใหม่/หยุด |"
         },
         {
-          "line": 134,
+          "line": 140,
           "status": "candidate_unreviewed",
           "text": "**ตัวอย่าง**: margin 40% → breakeven ROAS = 1/0.4 = **2.5**"
         },
         {
-          "line": 135,
+          "line": 141,
           "status": "candidate_unreviewed",
           "text": "ถ้า Ads Manager รายงาน ROAS 3.0 แต่ lift บอก incremental จริงแค่ 40% → iROAS = 1.2 → **ขาดทุน**"
         },
         {
-          "line": 175,
+          "line": 181,
           "status": "candidate_unreviewed",
           "text": "3. **Efficiency**: CPA/ROAS เทียบ 7 วันก่อน + เทียบเป้า"
         },
         {
-          "line": 176,
+          "line": 182,
           "status": "candidate_unreviewed",
           "text": "4. **Placement**: Threads/AN กินงบเกิน 15% ไหม?"
         },
         {
-          "line": 186,
+          "line": 192,
           "status": "candidate_unreviewed",
           "text": "- [ ] EMQ ≥ 6.0 (เป้า 7.5+)"
         }
       ],
       "path": "playbooks/meta-ads-ai-2026/docs/05-measurement-and-incrementality.md",
-      "sha256": "4f149360697511d200db9c7f24779edc5f42c327566655c1de3f198e1662b913"
+      "sha256": "18169592181090db8aa515f512e5fa18adaaec0c92793cd6de27ffd76b4af3dd"
     },
     {
       "candidates": [
@@ -3057,13 +3135,18 @@
           "text": "| ★ | Chartlex — Meta CAPI for Music 2026 | CAPI +13–19% attributed conversions (case) |"
         },
         {
-          "line": 93,
+          "line": 84,
+          "status": "candidate_unreviewed",
+          "text": "| ★ | Useryze News — [Meta will turn on automatic events for some existing Pixels unless you opt out](https://www.useryze.com/news/meta-automatic-events-existing-pixels-30-day-notice-opt-out-events-manager) · 16 ธ.ค. 2026 · เปิดอ่าน 28 ธ.ค. 2026 | Reported: Automatic Events บน Pixel เดิม, แจ้ง 30 วัน, review 7 วัน; ผู้เขียนเปิดหน้า Meta ไม่ได้ จึงยังไม่ Verified |"
+        },
+        {
+          "line": 94,
           "status": "candidate_unreviewed",
           "text": "| ★★ | MarketResearchThailand — Thailand Digital Advertising 2026 | Meta ~26% / TikTok 16% / YouTube 15% (DAAT) |"
         }
       ],
       "path": "playbooks/meta-ads-ai-2026/sources.md",
-      "sha256": "4cb843520f6a76fa790c919d3a33750967a9c1cdaa120d76ec1fbb79d52a34aa"
+      "sha256": "b3b0b55f5214ab286c8e796cfcb0d2ff819d0175082c2ca31a4558468971ec17"
     },
     {
       "candidates": [

@@ -11,3 +11,4 @@
 - [S7] TikTok, [Add disclaimers to ads](https://ads.tiktok.com/help/article/add-disclaimers-to-ads) (2024), platform guidance — ข้อแตกต่าง Spark/non-Spark; ตรวจหน้าล่าสุด
 - [S8] Meta, [About A/B testing](https://www.facebook.com/business/help/1738164643098669), platform guidance, ตรวจ 2026-11-07 — แยก audience และเปรียบเทียบ version
 - [S9] GOV.UK, [Managing research data](https://www.gov.uk/service-manual/user-research/managing-user-research-data-participant-privacy) (2018), UK primary guidance — practice ไม่ใช่กฎหมายไทย
+- [S10] Google Ads, [Use AI content label settings and disclosures](https://support.google.com/google-ads/answer/17140115?hl=en), platform guidance, หน้าไม่ระบุวันที่, เปิดอ่าน 2026-12-28 — AI label, ประเทศที่แสดง overlay, ข้อแนะนำ label เองและ audio disclosure

@@ -1,6 +1,8 @@
 # AI_research
 
-**อัปเดตล่าสุด 14 ธ.ค. 2026** · เพิ่มค่าเริ่มต้น [TikTok Smart+ Catalog Ads สำหรับ Website](playbooks/tiktok-performance-marketing/02-campaign-structure-smartplus.md) และผลต่อการอ่านผลทดสอบครีเอทีฟ
+**อัปเดตล่าสุด 28 ธ.ค. 2026** · แก้ข้อมูล [LINE OA Reply API และ Premium ID](playbooks/line-crm-retention-2026/02-line-oa-foundation.md) ที่เปลี่ยน 1 ก.พ. 2570 · เพิ่ม [Google Ads อัปเดต ธ.ค. 2026](playbooks/google-ads-search-demand-2026/01-playbook.md) และ [Search insights report](playbooks/google-ads-search-demand-2026/04-planning-measurement.md) · [Meta Automatic Events](playbooks/meta-ads-ai-2026/docs/05-measurement-and-incrementality.md) (Reported)
+
+*ก่อนหน้า 14 ธ.ค. 2026:* เพิ่มค่าเริ่มต้น [TikTok Smart+ Catalog Ads สำหรับ Website](playbooks/tiktok-performance-marketing/02-campaign-structure-smartplus.md) และผลต่อการอ่านผลทดสอบครีเอทีฟ
 
 > **ตรวจ repo 7 พ.ย. 2026:** มีข้อจำกัดและคำเตือนสำคัญเรื่องสูตร/ตัวเลข/หลักฐานใน [repo review และ gap register](REPO-REVIEW-2026-11-07.md). เป็น research ไม่ใช่ระบบที่ทดสอบจริง; ตรวจแหล่งและบัญชีปัจจุบันก่อนใช้.
 

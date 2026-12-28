@@ -22,7 +22,8 @@
 | MyCustomer CRM | ฿369/เดือน (ฟรีบน Pro) | membership, point, tier, targeted broadcast, dashboard |
 | OA Chat Package | ฿555/เดือน | chat history 5 ปี, tag ≤300, note, **AI Chatbot (Beta)** |
 | Verified badge | ฿888 ครั้งเดียว | blue badge, ค้นหาเจอ |
-| Premium ID | ~฿444–459/ปี | @yourbrand |
+| Premium ID | ~฿444–459/ปี ถึงรอบ ม.ค. 2570; ตั้งแต่ 1 ก.พ. 2570 ฿888/ปี (Web/Android, ไม่รวม VAT) หรือ ฿899/ปี (iOS) — Verified, ประกาศ LINE 24 ธ.ค. 2026 | @yourbrand |
+| Reply API (chatbot/webhook ตอบกลับ) | ตั้งแต่ 1 ก.พ. 2570: ฟรี 25,000 ข้อความ/เดือน ต้องลงทะเบียน; Unlimited ฿5,000/เดือน ผ่าน Agency Partner — Verified, ประกาศ LINE 30 ต.ค. และ 21 ธ.ค. 2026 | ดูบท 02 ขั้น 2b |
 
 **ชุดที่แนะนำสำหรับ SME ที่จริงจัง:** Pro (฿1,780) + OA Chat Package (฿555) = **฿2,335/เดือน** ≈ ฿28,000/ปี
 เทียบกับงบ TikTok 2–3 วัน — คุ้มที่สุดใน stack ทั้งหมด

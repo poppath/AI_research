@@ -107,7 +107,9 @@ Breakeven repeat = (250 − 145) ÷ 160 = 66%
 16,310 messages  → Pro คุ้มกว่าถ้าจะซื้อ CRM อยู่แล้ว
 ```
 
-**Add-ons:** OA Chat Package ฿555/เดือน · Verified badge ฿888 ครั้งเดียว · Premium ID ~฿444–459/ปี
+**Add-ons:** OA Chat Package ฿555/เดือน · Verified badge ฿888 ครั้งเดียว · Premium ID ~฿444–459/ปี (ถึงรอบ ม.ค. 2570; ตั้งแต่ 1 ก.พ. 2570 ฿888/ปี Web/Android ไม่รวม VAT, ฿899/ปี iOS — Verified, LINE 24 ธ.ค. 2026)
+
+**Reply API ตั้งแต่ 1 ก.พ. 2570:** ฟรี 25,000 ข้อความ/เดือน ต่อ OA (ไม่ทบ), ต้องลงทะเบียน; Unlimited ฿5,000/เดือน — Verified, LINE 30 ต.ค./21 ธ.ค. 2026; ติดตามจำนวนข้อความตอบกลับรายเดือนเป็น guardrail
 
 ---
 

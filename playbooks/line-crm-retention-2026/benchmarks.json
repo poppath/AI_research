@@ -45,7 +45,33 @@
       "oa_chat_package_thb_month": 555,
       "mycustomer_crm_thb_month": 369,
       "verified_badge_thb_onetime": 888,
-      "premium_id_thb_year": 444
+      "premium_id_thb_year": 444,
+      "premium_id_note": "444 = Web/Android ถึงรอบ ม.ค. 2570; ตั้งแต่ 1 ก.พ. 2570 ดู premium_id_from_2027_02_01 (แก้ 2026-12-28 ตามประกาศ LINE 24 ธ.ค. 2026)",
+      "premium_id_from_2027_02_01": {
+        "as_of": "2026-12-24",
+        "source_type": "platform",
+        "web_android_thb_year_excl_vat": 888,
+        "ios_thb_year": 899,
+        "ios_note": "ไม่รวมค่าใช้จ่ายตามโครงสร้างราคาของ Apple",
+        "source": "https://lineforbusiness.com/th/news/20261201"
+      }
+    },
+    "reply_api_from_2027_02_01": {
+      "as_of": "2026-12-21",
+      "source_type": "platform",
+      "effective_date": "2027-02-01",
+      "free_messages_per_month": 25000,
+      "free_quota_rollover": false,
+      "unlimited_package_thb_month": 5000,
+      "unlimited_vat_stated": false,
+      "registration_required": true,
+      "unregistered_behavior": "unknown",
+      "oa_manager_auto_response_affected": false,
+      "sources": [
+        "https://lineforbusiness.com/th/news/20261030",
+        "https://lineforbusiness.com/th/news/20261030-WJF",
+        "https://lineforbusiness.com/th/news/20261221"
+      ]
     },
     "breakpoints": {
       "pro_cheaper_than_basic_overage_at_messages": 20000,
@@ -55,7 +81,7 @@
       "1 message = 1 การส่งถึง 1 เพื่อน",
       "เพื่อนที่ block ไม่ถูกนับ",
       "โควต้ารีเซ็ตทุกเดือน ไม่ทบ",
-      "Reply API ไม่นับโควตา",
+      "Reply API ไม่นับโควตา broadcast ของแพ็กเกจ (ข้ออ้างเดิม ยังไม่ตรวจซ้ำ); ตั้งแต่ 2027-02-01 มีโควตาของตัวเอง ดู reply_api_from_2027_02_01",
       "push / multicast / broadcast / narrowcast นับโควตา"
     ]
   },
