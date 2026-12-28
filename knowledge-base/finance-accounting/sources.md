@@ -78,3 +78,23 @@
 - IFRS Foundation, *IASB proposes amendments to IFRS 18 on the presentation of tax charges that substitute for income taxes*, ธ.ค. 2026, เปิดอ่าน 14 ธ.ค. 2026 — https://www.ifrs.org/news-and-events/news/2026/12/iasb-proposes-amendments-ifrs-18-presentation-tax-charges/
 - IFRS Foundation, *IFRS for SMEs Accounting Standard—Consolidation Exception*, ออกข้อแก้ไข 30 พ.ย. 2026, เปิดอ่าน 14 ธ.ค. 2026 — https://www.ifrs.org/projects/completed-projects/2026/ifrs-for-smes-accounting-standard-consolidation-exception/
 - IFRS Foundation, *December 2026 IFRS for SMEs Accounting Standard Update*, ธ.ค. 2026, เปิดอ่าน 14 ธ.ค. 2026 — https://www.ifrs.org/supporting-implementation/2015-ifrs-for-smes-supporting-materials/sme-updates/2026/december-2026-ifrs-for-smes-accounting-standard-update/
+
+## แหล่งอัปเดต 28 ธันวาคม 2569
+
+ช่วงค้นหา 14–28 ธ.ค. 2569 · เปิดอ่านทุกแหล่งวันที่ 28 ธ.ค. 2569
+
+- กรมสรรพากร, หน้าหลัก/ข่าว (พระราชกฤษฎีกาภาษีส่วนเพิ่ม ลง 25 ธ.ค. 2569; ระบบ D-Tax Appeals 14 ธ.ค. 2569), เปิดอ่าน 28 ธ.ค. 2569 — https://www.rd.go.th/272.html
+- กรมสรรพากร, พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์การพิจารณาการอยู่ในบังคับต้องเสียภาษีส่วนเพิ่มฯ, ราชกิจจานุเบกษา 24 ธ.ค. 2569 (เล่ม 143 ตอนที่ 80 ก), เปิดอ่าน 28 ธ.ค. 2569 — https://www.rd.go.th/fileadmin/user_upload/kormor/newlaw/dctut1.pdf
+- แนวหน้า, สรุปมติ ครม. (ร่างพระราชกฤษฎีกาภาษีส่วนเพิ่ม), 30 ธ.ค. 2568, เปิดอ่าน 28 ธ.ค. 2569 — https://www.naewna.com/politic/938121
+- กรมสรรพากร, ข่าวแจก ปชส. 6/2570 (ร่างพระราชกฤษฎีการายจ่ายสินบน มาตรา 65 ตรี), 2 ธ.ค. 2569, เปิดอ่าน 28 ธ.ค. 2569 — https://www.rd.go.th/fileadmin/user_upload/news/2569thai/news6_2570.pdf
+- สำนักเลขาธิการคณะรัฐมนตรี/ทำเนียบรัฐบาล, สรุปผลการประชุม ครม. 15 ธ.ค. 2569 (ร่างพระราชกฤษฎีกาลดอากรแสตมป์ EEC เมืองการบิน), 15 ธ.ค. 2569, เปิดอ่าน 28 ธ.ค. 2569 — https://www.thaigov.go.th/uploads/document/212/2026/12/pdf/20261215164125_3053.pdf
+- กรมสรรพากร, ประกาศอธิบดีกรมสรรพากรเกี่ยวกับภาษีเงินได้ (ฉบับที่ 59), 18 ธ.ค. 2569, เปิดอ่าน 28 ธ.ค. 2569 — https://www.rd.go.th/fileadmin/user_upload/kormor/newlaw/dgg59A.pdf
+- กรมสรรพากร, ประกาศอธิบดีกรมสรรพากรเกี่ยวกับภาษีเงินได้ (ฉบับที่ 60), 21 ธ.ค. 2569, เปิดอ่าน 28 ธ.ค. 2569 — https://www.rd.go.th/fileadmin/user_upload/kormor/newlaw/dgg60A.pdf
+- กรมสรรพากร, ข่าวเด่น: บริจาคพรรคการเมืองผ่าน e-Donation, 14 ธ.ค. 2569, เปิดอ่าน 28 ธ.ค. 2569 — https://www.rd.go.th/27208.html
+- สำนักงานบัญชี nasnpptk, D-Tax Appeals, ปรับปรุง 22 ธ.ค. 2569, เปิดอ่าน 28 ธ.ค. 2569 (Reported) — https://www.nasnpptk.com/content/12132/d-tax-appeals
+- สภาวิชาชีพบัญชี, ประกาศ TFRS 18/19 และ TAS 7 ในราชกิจจานุเบกษา, 20 พ.ค. 2569, เปิดอ่าน 28 ธ.ค. 2569 — https://tfac.or.th/news/184280/
+- สภาวิชาชีพบัญชี, คู่มือ TFRS 18, 31 ส.ค. 2569, เปิดอ่าน 28 ธ.ค. 2569 — https://tfac.or.th/news/184381/
+- InfoQuest, ก.ล.ต. รับฟังความเห็นเรื่องการจำแนกค่าใช้จ่ายเพื่อรองรับ TFRS 18, 30 ต.ค. 2569, เปิดอ่าน 28 ธ.ค. 2569 (Reported) — https://www.infoquest.co.th/?p=671754
+- IFRS Foundation, *IFRS 18 Presentation and Disclosure in Financial Statements* (หน้ามาตรฐาน), เปิดอ่าน 28 ธ.ค. 2026 — https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/
+- IFRS Foundation, *IASB Update December 2026*, 15 ธ.ค. 2026, เปิดอ่าน 28 ธ.ค. 2026 — https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/
+- IFRS Foundation, ข่าวเผยแพร่ IASB Update/podcast และ IFRIC addendum, 15 ธ.ค. 2026, เปิดอ่าน 28 ธ.ค. 2026 — https://www.ifrs.org/news-and-events/news/2026/12/dec-2026-iasb-update-podcast-nov-ifric-addendum/
