@@ -118,3 +118,16 @@
 ## อัปเดตการวัดผลแอป · ธ.ค. 2026
 
 - Meta for Business, *How Updates to Meta’s AI Models Help App Advertisers Optimize for Longer-Term Value*, เผยแพร่ 2 ธ.ค. 2026, เปิดอ่าน 14 ธ.ค. 2026 — https://hr-hr.facebook.com/business/news/28d-app-value-optimzation
+
+## อัปเดตรายสัปดาห์ · 28 ธ.ค. 2026
+
+> ช่วงค้น: 14–28 ธ.ค. 2026 · เปิดอ่านทุกแหล่ง 28 ธ.ค. 2026
+
+- ★★★ Meta Business Help Center, *About automatic events*, หน้าไม่ระบุวันที่เผยแพร่, เปิดอ่าน 28 ธ.ค. 2026 — https://www.facebook.com/business/help/1292598407460746
+- ★★★ Meta Newsroom, *Tell Your Story With New Muse Image and Video Features*, เผยแพร่ 16/17 ธ.ค. 2026 (หน้าแสดงทั้งสองวัน), เปิดอ่าน 28 ธ.ค. 2026 — https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/
+- ★★★ Meta for Business, *From Output to Outcome: Transforming Marketing Science in the Era of AI*, เผยแพร่ 22 ธ.ค. 2026, เปิดอ่าน 28 ธ.ค. 2026 — https://www.facebook.com/business/news/transforming-marketing-science-in-the-era-of-ai
+- ★★★ Meta for Business, *Capture the next wave of holiday demand with Cyber 5 insights*, เผยแพร่ 16 ธ.ค. 2026, เปิดอ่าน 28 ธ.ค. 2026 — https://business.meta.com/news/next-wave-of-holiday-demand-with-cyber-5-insights/
+- ★★★ Meta Newsroom, *Less busywork, more room to grow: Muse for Small Business launches in Australia*, เผยแพร่ 10 ธ.ค. 2026 (ก่อนช่วงค้น แต่ยังไม่อยู่ใน repo), เปิดอ่าน 28 ธ.ค. 2026 — https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/
+- ★★★ Meta for Developers, *Marketing API Changelog* (ตารางเวอร์ชัน), เปิดอ่าน 28 ธ.ค. 2026 — https://developers.facebook.com/documentation/ads-commerce/marketing-api/marketing-api-changelog
+- ★★ Integral Ad Science, *IAS Expands Meta Threads Measurement to Include Viewability and Invalid Traffic*, เผยแพร่ 17/18 ธ.ค. 2026, เปิดอ่าน 28 ธ.ค. 2026 — https://integralads.com/news/ias-expands-meta-threads-measurement-to-include-viewability-and-invalid-traffic/
+- ★★ AdsUploader, *Meta Ads Updates and News: December 2026* (อัปเดต 15 ธ.ค. 2026), เปิดอ่าน 28 ธ.ค. 2026 — https://adsuploader.com/blog/meta-ads-updates (ใช้เฉพาะวันที่เริ่มได้รับอีเมลแจ้ง automatic events)

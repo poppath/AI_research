@@ -186,6 +186,8 @@ Andromeda อ่านเนื้อหาแอด (ภาพ, ข้อคว
 - เนื้อหาที่สร้างด้วย AI ควรมี label ตามข้อกำหนดของแพลตฟอร์ม และตามนโยบายแบรนด์
 - หลีกเลี่ยง: ภาพบุคคลเหมือนจริงที่ไม่ได้ยินยอม, การเลียนแบบ celeb, ข้อความสุขภาพ/การเงินที่ไม่มีหลักฐาน
 - เก็บ "source of truth" ของ asset (ไฟล์ตั้งต้น + prompt) ไว้เพื่อการตรวจสอบย้อนหลัง
+- **Verified · 16–17 ธ.ค. 2026:** Meta ระบุว่า Muse Image 2 จะขับเคลื่อน image generation ใน Advantage+ creative และ Muse Video 2 จะขับเคลื่อน video generation ใน Ads Creative Studio (คลิปสูงสุด 30 วินาที พร้อมเสียง sync); งานจาก Muse/Meta AI มีลายน้ำล่องหน Content Seal — วัน rollout ในเครื่องมือโฆษณาและสเปก (สัดส่วน/ความละเอียด) = **Unknown** [Meta Newsroom](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/)
+- **Inference:** เมื่อเริ่มใช้ ให้ทดสอบคลิปจาก Muse Video 2 เทียบกับคลิปที่ตัดเองแบบ 1 ตัวแปร, ตรวจข้อความไทย/โลโก้ทุกเฟรม และวางข้อความสำคัญใน safe zone เหมือนงานปกติ
 
 ---
 

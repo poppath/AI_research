@@ -36,6 +36,14 @@
 - ตั้ง **8 events ต่อโดเมน** เรียงความสำคัญ: Purchase → Lead → ATC → InitiateCheckout → ViewContent → …
 - ถ้าตั้งผิด ลำดับ event จะถูก prioritize ผิด → optimization เพี้ยน
 
+### 1.4 Automatic events บน Pixel เดิม (อัปเดต 28 ธ.ค. 2026)
+
+- **Verified · หน้า Help Center ไม่ระบุวันที่ (เปิดอ่าน 28 ธ.ค. 2026):** Pixel เดิมที่ถูก auto-upgrade จะถูกเปิด Automatic events หลังแจ้งล่วงหน้า 30 วัน เว้นแต่ opt-out ก่อน; Pixel ที่ใช้ "Track events automatically without code" แบบเดิมจะถูกย้ายเข้าระบบใหม่ด้วยเงื่อนไขแจ้งล่วงหน้า 30 วันเช่นกัน [Meta Business Help Center](https://www.facebook.com/business/help/1292598407460746)
+- **Verified · แหล่งเดียวกัน:** Automatic event ใหม่แต่ละตัวมีเวลาตรวจ 7 วันใน Events Manager ถ้าไม่ทำอะไรจะ go live เอง; event ที่ตั้งเองไม่ถูกแก้หรือลบ; ถ้าซ้ำกัน dedup ออกแบบให้เก็บ event ของเราและทิ้ง Automatic event
+- **Verified · แหล่งเดียวกัน:** Automatic events **ไม่มี parameter** — Purchase ที่ระบบเพิ่มให้ไม่มี value/currency; Meta ระบุเองว่าจำนวน event ที่เพิ่มขึ้นไม่ได้แปลว่า conversion ที่ไม่ซ้ำหรือผลโฆษณาดีขึ้น; ปิดฟีเจอร์แล้ว event ที่เพิ่มไว้ยังรายงานต่อจนกว่าจะลบ
+- **Reported · 15 ธ.ค. 2026:** ผู้ลงโฆษณาเริ่มได้รับอีเมลแจ้งราว 14 ธ.ค. 2026 [AdsUploader](https://adsuploader.com/blog/meta-ads-updates)
+- **Inference:** ก่อนครบ 30 วัน ให้ตัดสินใจราย Pixel (opt-out หรือเข้าไปตรวจ event ที่รอ), ยังส่ง Purchase พร้อม value/currency ผ่าน Pixel/CAPI ของเราเอง, และบันทึกวันเปลี่ยนใน experiment log เพื่อไม่ให้ยอด event ที่กระโดดถูกอ่านเป็นผลของแคมเปญ
+
 ---
 
 ## 2. Event Taxonomy (มาตรฐานที่ควรใช้)
@@ -118,6 +126,13 @@
 | < 3% หรือลบ | แทบไม่มี incremental | พิจารณาโครงสร้างใหม่/หยุด |
 
 > จำไว้: lift ที่ต่ำใน retargeting เป็นเรื่องปกติ — เพราะคนกลุ่มนั้นมักจะซื้ออยู่แล้ว
+
+### 4.4 แนวทางจาก Meta Marketing Science และข้อมูล Cyber 5 (ธ.ค. 2026)
+
+- **Verified · 22 ธ.ค. 2026:** Meta เผยแพร่บทที่ 1 ของชุด *From Output to Outcome: Transforming Marketing Science in the Era of AI* วาง "Impact Flywheel" 3 ระดับ (answer faster / answer more richly / ask anew) และ 4 ด้านที่ต้องทำ: ฐานข้อมูลบริบทของธุรกิจ, incrementality และผลทางธุรกิจ, การประเมินความแม่นยำและ orchestration, และขอบเขตงานคนกับ AI; เตือนว่า "orchestration without evaluation industrializes errors" และให้เน้น incrementality มากกว่า proxy metric [Meta for Business](https://www.facebook.com/business/news/transforming-marketing-science-in-the-era-of-ai)
+- **Inference:** สอดคล้องกับ guardrail ใน `playbook/` — AI ที่ปรับงบต้องไม่เป็นผู้ตัดสินผลเพียงรายเดียว ต้องมี lift/geo test หรือข้อมูล backend เป็นตัวตรวจ (เอกสารนี้มาจากผู้ขายเครื่องมือ จึงไม่มีตัวเลขผลลัพธ์หรือข้อมูลไทย)
+- **Reported · 16 ธ.ค. 2026:** Meta รายงานว่าโฆษณาที่ optimize เพื่อ purchase ทั่วโลก มีค่ามัธยฐาน cost per purchase ช่วง Cyber 5 (26–30 พ.ย. 2026) ต่ำกว่าฐาน 1–28 ต.ค. 13% (Cyber Monday ต่ำกว่า 19%) ขณะที่มัธยฐาน conversion rate เพิ่ม 49% และ CPM เพิ่ม 36% — เป็นตัวเลขของแพลตฟอร์ม ระดับโลก ใช้เป็น benchmark ไทยไม่ได้ [Meta for Business](https://business.meta.com/news/next-wave-of-holiday-demand-with-cyber-5-insights/)
+- **Verified · 16 ธ.ค. 2026:** คำแนะนำของ Meta สำหรับ Q5/ม.ค.: อ่าน CPM คู่กับ conversion rate, cost per purchase และ ROAS — อย่าตัดงบเพราะ CPM อย่างเดียว; ทดสอบเล็กแบบมีเป้าและวันรีวิวก่อนสเกล; อย่าสันนิษฐานว่า Q5 จะถูกกว่าเสมอ [Meta for Business](https://business.meta.com/news/next-wave-of-holiday-demand-with-cyber-5-insights/)
 
 ---
 

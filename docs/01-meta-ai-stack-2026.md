@@ -28,6 +28,8 @@
 - โมเดลภาพรุ่นใหม่ที่ขับเคลื่อน image generation ใน Advantage+ Creative
 - ใช้กับ: background generation, product scene, image expansion
 - ข้อควรระวัง: ภาพสินค้าที่มีเงื่อนไขแบรนด์เข้ม (สี, โลโก้, วัสดุ) ต้อง preview ทุกครั้ง
+- **Verified · 16–17 ธ.ค. 2026 (อัปเดต 28 ธ.ค.):** Meta เปิดตัว **Muse Image 2** และ **Muse Video 2** และระบุว่าสำหรับผู้ลงโฆษณา โมเดลเหล่านี้ "will power" image generation ใน Advantage+ creative และ video generation ใน Ads Creative Studio; Muse Video 2 สร้างคลิปได้ยาวสูงสุด 30 วินาทีพร้อมเสียงที่ sync กับภาพ (ระบุในบริบทการสร้างวิดีโอทั่วไป); ภาพ/วิดีโอที่สร้างใน Muse หรือ Meta AI ติดลายน้ำล่องหน Content Seal [Meta Newsroom](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/)
+- **Unknown:** วัน rollout ใน Ads Manager, ประเทศที่ใช้ได้ (รวมไทย), สัดส่วนภาพ/ความละเอียด และว่า Content Seal ใช้กับงานจากเครื่องมือโฆษณาด้วยหรือไม่ — ประกาศไม่ได้ระบุ
 
 ---
 
@@ -66,6 +68,9 @@
 | **Virtual try-on** | ลองเสื้อผ้าบนนางแบบ virtual | Fashion/apparel เท่านั้น |
 | **Business AI agents** | ตอบ FAQ, แนะนำสินค้าใน Messenger/WhatsApp/IG/FB | ต้องต่อ knowledge base ที่ถูกต้อง + มี fallback to human |
 | **Muse for Small Business** | AI agent (approval-gated) เชื่อม ad account | ต้องอนุมัติสิทธิ์; เหมาะธุรกิจเล็กที่ไม่มีทีม |
+
+- **Verified · 10 ธ.ค. 2026 (เพิ่ม 28 ธ.ค.):** Muse for Small Business เปิดในออสเตรเลีย — ดูว่าแอดไหนให้ผลและควรรีเฟรชครีเอทีฟ/ย้ายงบตรงไหน เชื่อม ad account ผ่าน Business Manager และ "asks for your approval before it publishes, sends or spends"; ความพร้อมของฟีเจอร์/connector ต่างกันตามตลาดและบัญชี [Meta Newsroom](https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/)
+- **Unknown:** ยังไม่พบประกาศจาก Meta ว่าเปิดในไทย
 
 **หลักปฏิบัติ**: ใช้ generative AI เพื่อ *เพิ่มจำนวน variant* และ *ลดต้นทุนการผลิต* — ไม่ใช่เพื่อ *คิดกลยุทธ์* เพราะ AI ไม่รู้ว่าลูกค้าซื้อเพราะอะไรจริง ๆ
 
@@ -126,6 +131,9 @@
 | **Conversion Lift / A/B test** | วัด causation | ต้องมี volume พอ (มัก ≥ 100–500 conversions) |
 | **Incremental attribution** | คอลัมน์เทียบ relative incrementality | ใช้จัดอันดับแคมเปญภายใน Meta เท่านั้น |
 | **Experiments (A/B)** | แยกทดสอบโครงสร้าง | 1 ตัวแปร/ครั้ง |
+| **Automatic events** | AI ระบุ standard event จากกิจกรรมที่ Pixel ส่งอยู่แล้ว | Pixel เดิมถูกเปิดหลังแจ้ง 30 วันถ้าไม่ opt-out; ไม่มี value/currency — ดู `docs/05` §1.4 |
+
+- **Verified · เปิดอ่าน 28 ธ.ค. 2026 (แก้ไขข้อมูลเวอร์ชัน API):** Marketing API changelog ระบุ v27.0 ออก 4 พ.ย. 2026, v26.0 ออก 29 ก.ค. 2026, v25.0 ใช้ได้ถึง 23 ก.พ. 2027 และ v24.0 หมดอายุแล้ว 10 พ.ย. 2026 — integration ที่ยังเรียก v25 ควรย้ายไป v26/v27 ก่อนเส้นตาย (โน้ตเดิม 6 พ.ย. อ้างถึงแค่ v26) [Meta for Developers](https://developers.facebook.com/documentation/ads-commerce/marketing-api/marketing-api-changelog)
 
 ---
 

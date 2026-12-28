@@ -1,6 +1,6 @@
 # Meta Ads × AI Playbook 2026
 
-**อัปเดตล่าสุด 14 ธ.ค. 2026** · เพิ่ม [ตัวเลือกปรับการส่งโฆษณาตามมูลค่าการซื้อในแอป 28 วัน](docs/05-measurement-and-incrementality.md) พร้อมขอบเขต Android/iOS และเงื่อนไขอ่านผล
+**อัปเดตล่าสุด 28 ธ.ค. 2026** · เพิ่ม [Automatic events บน Pixel เดิม (เปิดเองหลังแจ้ง 30 วัน)](docs/05-measurement-and-incrementality.md), แนวทาง Marketing Science + ข้อมูล Cyber 5 ของ Meta, [Muse Image 2 / Video 2 ในเครื่องมือโฆษณา](docs/04-creative-ai-production.md), การวัด Threads ของ IAS และสถานะ Marketing API v27 · ก่อนหน้า (14 ธ.ค.): ตัวเลือก app value optimization 28 วัน
 
 > งานวิจัย + เพลย์บุ๊กปฏิบัติการ สำหรับทำโฆษณา Facebook/Meta ให้มีประสิทธิภาพด้วย AI
 > ครอบคลุม: การเข้าถึง (Reach) · Target Audience · ทุก placement (Facebook, Instagram, Reels, Stories, Threads, Messenger, WhatsApp) · เครื่องมือ AI ของ Meta · ระบบสร้างครีเอทีฟด้วย AI · การวัดผลแบบเพิ่มส่วน (incrementality)

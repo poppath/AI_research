@@ -125,6 +125,7 @@
 - เหมาะ: awareness, content distribution, แบรนด์ที่อยากดู "มนุษย์"
 - ไม่เหมาะ: hard-sell / discount ที่ต้องการ conversion ทันที (แต่ทดสอบได้)
 - ใช้ placement value rule ลด bid ถ้า CPA แย่
+- **Verified · 17–18 ธ.ค. 2026 (ข่าวประชาสัมพันธ์ของ IAS):** IAS เพิ่มการวัด viewability และ invalid traffic (IVT) สำหรับโฆษณาใน Threads Feed ใน Total Media Quality for Meta (เดิมมี brand safety/suitability แล้ว) ประกาศไม่ระบุตลาดที่ใช้ได้และไม่กล่าวถึง MRC accreditation สำหรับ Threads [Integral Ad Science](https://integralads.com/news/ias-expands-meta-threads-measurement-to-include-viewability-and-invalid-traffic/)
 
 ### 3.5 Messenger / WhatsApp (Conversational)
 

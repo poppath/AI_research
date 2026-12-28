@@ -109,3 +109,11 @@
 
 - **รอบถัดไป**: 2027-02-06 (หรือเมื่อ Meta ประกาศ การเปลี่ยนแปลงครั้งใหญ่)
 - **สิ่งที่ต้องทำทุกรอบ**: ตรวจ changelog Marketing API, ตรวจ placement ใหม่, ตรวจตัวเลข reach, ทบทวน thresholds ใน `agent-rules.yaml`
+
+---
+
+### การแก้ไข / ติดตามผล · 28 ธ.ค. 2026
+
+- **Correction (Verified, เปิดอ่าน 28 ธ.ค. 2026):** รายการ "Marketing API v26" ข้างบนไม่ใช่เวอร์ชันล่าสุดแล้ว — changelog ระบุ v27.0 ออก 4 พ.ย. 2026 และ v25.0 ใช้ได้ถึง 23 ก.พ. 2027 (ดู `docs/01` §5)
+- **Unknown:** "Lead Quality Preference" 5 ระดับใน instant forms มีเพียงรายงานจากบุคคลที่สาม (ราว 14–26 ธ.ค. 2026); หน้า Help Center *About performance goals for lead ads* ที่เปิดอ่าน 28 ธ.ค. ยังไม่กล่าวถึง — ยังไม่บันทึกเป็นข้อเท็จจริง
+- **Unknown:** การเปลี่ยนชื่อ placement "Ads on Facebook Reels" → "Facebook Reel Overlay" และตัวเลือก 90 วัน "Match more events to your customers" ใน Events Manager มีแต่รายงานจากสื่อ/ผู้เชี่ยวชาญ ไม่พบหน้า Meta ที่ยืนยัน
